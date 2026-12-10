@@ -1,0 +1,11 @@
+-- a bottle (slim): up to three across in a wide slot; a box: two; heavy looks: one
+check("slim, wide slot: three", #ShelfPacking.offsets(Vector3.new(0.4, 1.5, 0.4), 4, 4) == 3)
+check("wide pack: two", #ShelfPacking.offsets(Vector3.new(2, 1, 0.5), 10, 3) == 2)
+check("narrow slot: one", #ShelfPacking.offsets(Vector3.new(2, 1, 0.5), 2, 3) == 1)
+check("many parts: one", #ShelfPacking.offsets(Vector3.new(0.4, 1.5, 0.4), 4, 9) == 1)
+local three = ShelfPacking.offsets(Vector3.new(0.4, 1.5, 0.4), 4, 4)
+check("centred", near(three[1].X + three[3].X, 0) and near(three[2].X, 0))
+local spots = ShelfPacking.crate(Vector3.new(1, 1, 1), 4, 4)
+check("crate: three across, two rows", #spots == 6)
+check("crate: within budget", #ShelfPacking.crate(Vector3.new(1, 1, 1), 4, 30) * 30 <= ShelfPacking.CrateBudget)
+finish("ShelfPacking")

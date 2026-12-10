@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:open77-shop-kit:schema:catalogue",
+  "title": "Shop catalogue",
+  "description": "What a shop sells in the game: categories and products with an in-game price. A product may point to a 3D model (model manifest id) and to a product at a real store's order provider (providerSku). The OPEN//77 resource's content/catalog.json is the same file with currency at the top and age18 on products; both spellings are accepted.",
+  "type": "object",
+  "required": [
+    "version",
+    "categories",
+    "products"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "store": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "currency"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "currency": {
+          "type": "string",
+          "description": "In-game money, e.g. \"eddies\" on OPEN//77, \"coins\" in your own game."
+        }
+      }
+    },
+    "notes": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "$ref": "#/$defs/text"
+          },
+          "ageRestricted": {
+            "type": "boolean",
+            "description": "Everything in this category is 18+."
+          }
+        }
+      }
+    },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "category",
+          "price",
+          "name"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "category": {
+            "$ref": "#/$defs/id"
+          },
+          "price": {
+            "type": "number",
+            "minimum": 0,
+            "description": "In-game price in store.currency."
+          },
+          "name": {
+            "$ref": "#/$defs/text"
+          },
+          "desc": {
+            "$ref": "#/$defs/text"
+          },
+          "model": {
+            "$ref": "#/$defs/id",
+            "description": "Id of the product's model in the model manifest. Leave out when the model has the product's own id."
+          },
+          "providerSku": {
+            "type": "string",
+            "maxLength": 128,
+            "description": "The same product at your order provider (a real store's API). Leave out for game-only goods."
+          },
+          "weightG": {
+            "type": "number",
+            "minimum": 0
+          },
+          "ageRestricted": {
+            "type": "boolean"
+          },
+          "station": {
+            "type": "string",
+            "description": "Made to order at a station (\"cafe\") instead of taken from a shelf."
+          },
+          "effect": {
+            "type": "object",
+            "description": "What eating or drinking it does in the game (OPEN//77: Open77.stats).",
+            "required": [
+              "type"
+            ],
+            "properties": {
+              "type": {
+                "enum": [
+                  "food",
+                  "drink",
+                  "heal",
+                  "none"
+                ]
+              },
+              "health": {
+                "type": "number"
+              },
+              "stamina": {
+                "type": "number"
+              }
+            }
+          },
+          "age18": {
+            "type": "boolean",
+            "description": "Same as ageRestricted (the OPEN//77 resource's spelling)."
+          }
+        }
+      }
+    },
+    "currency": {
+      "type": "string",
+      "description": "In-game money, when there is no store object."
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_.-]{0,95}$"
+    },
+    "text": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      ]
+    }
+  }
+}

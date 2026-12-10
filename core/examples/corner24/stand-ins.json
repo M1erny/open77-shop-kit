@@ -1,0 +1,21 @@
+{
+  "note": "Input for core/tools/make-stand-ins.py: one plain shape per product of the Corner 24 demo (the same ids, sizes and colours as open77/world/example/make_example.py). dims are [W, D, H] in metres.",
+  "products": [
+    {"id": "water_still", "name": {"en": "Still Water 0.5 l"}, "kind": "bottle", "dims": [0.065, 0.065, 0.22], "colour": "#8FD3F4", "band": "#1E6FB8"},
+    {"id": "cola_soda", "name": {"en": "Cola Soda, can"}, "kind": "can", "dims": [0.066, 0.066, 0.115], "colour": "#B3202A", "band": "#EDEDED"},
+    {"id": "lemon_soda", "name": {"en": "Lemon Soda, can"}, "kind": "can", "dims": [0.066, 0.066, 0.115], "colour": "#F2D129", "band": "#2E8B3A"},
+    {"id": "energy_drink", "name": {"en": "Energy Drink, can"}, "kind": "can", "dims": [0.058, 0.058, 0.155], "colour": "#1B1B1F", "band": "#38E07B"},
+    {"id": "iced_coffee", "name": {"en": "Iced Coffee"}, "kind": "bottle", "dims": [0.06, 0.06, 0.18], "colour": "#6B4A33", "band": "#E8DCC8"},
+    {"id": "orange_juice", "name": {"en": "Orange Juice 1 l"}, "kind": "carton", "dims": [0.09, 0.065, 0.2], "colour": "#F28C28", "band": "#FFFFFF"},
+    {"id": "salted_crisps", "name": {"en": "Salted Crisps"}, "kind": "bag", "dims": [0.17, 0.07, 0.24], "colour": "#E3B23C", "band": "#C0392B"},
+    {"id": "pretzel_sticks", "name": {"en": "Pretzel Sticks"}, "kind": "box", "dims": [0.12, 0.05, 0.2], "colour": "#8E5A2B", "band": "#F5E6C8"},
+    {"id": "milk_chocolate", "name": {"en": "Milk Chocolate Bar"}, "kind": "slab", "dims": [0.16, 0.025, 0.08], "colour": "#5A2E1A", "band": "#D9C3A5"},
+    {"id": "instant_noodles", "name": {"en": "Instant Noodles Cup"}, "kind": "cup", "dims": [0.095, 0.095, 0.11], "colour": "#E74C3C", "band": "#FDF2E9"},
+    {"id": "ham_sandwich", "name": {"en": "Ham Sandwich"}, "kind": "box", "dims": [0.13, 0.07, 0.13], "colour": "#F4E1C1", "band": "#4C7A34"},
+    {"id": "rice_ball", "name": {"en": "Rice Ball"}, "kind": "box", "dims": [0.1, 0.05, 0.1], "colour": "#FAFAFA", "band": "#2C3E50"},
+    {"id": "aa_batteries", "name": {"en": "AA Batteries, 4 pack"}, "kind": "box", "dims": [0.07, 0.025, 0.12], "colour": "#2D3436", "band": "#FDCB6E"},
+    {"id": "pocket_tissues", "name": {"en": "Pocket Tissues"}, "kind": "box", "dims": [0.11, 0.035, 0.055], "colour": "#DFE6E9", "band": "#74B9FF"},
+    {"id": "synth_beer", "name": {"en": "Synth Beer, can"}, "kind": "can", "dims": [0.066, 0.066, 0.165], "colour": "#C9A227", "band": "#1D3557", "age_18": true},
+    {"id": "red_wine", "name": {"en": "Red Wine 0.75 l"}, "kind": "bottle", "dims": [0.075, 0.075, 0.3], "colour": "#4A0E1A", "band": "#D4AF37", "age_18": true}
+  ]
+}

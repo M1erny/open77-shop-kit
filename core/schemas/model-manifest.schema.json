@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:open77-shop-kit:schema:model-manifest",
+  "title": "Model manifest (models/manifest.json, library.json)",
+  "description": "One entry per product model. Every engine in the kit reads this file: OPEN//77 (via NCWE), Unreal, Roblox and the web viewer. Each model is a self-contained .glb: metres, standing on its base at y = 0, centred on x and z, printed front towards glTF +Z, one mesh, one opaque material, one JPEG colour picture. models/FORMAT.md has the full rules and the fields; readers ignore fields they do not know.",
+  "type": "object",
+  "required": [
+    "products"
+  ],
+  "properties": {
+    "format": {
+      "type": "string",
+      "description": "Optional marker, e.g. \"shop-kit-models/1\"."
+    },
+    "note": {
+      "type": "string"
+    },
+    "updated": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of entries in products (checked by core/tools/check-shop.mjs)."
+    },
+    "licence": {
+      "type": "string",
+      "description": "Default licence of the files, e.g. CC0-1.0."
+    },
+    "products": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/model"
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_.-]{0,95}$"
+    },
+    "text": {
+      "description": "Plain text, or text per language: { \"en\": \"Still water\", \"pl\": \"Woda niegazowana\" }.",
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      ]
+    },
+    "model": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "dims",
+        "file"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "brand": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "null for generic goods."
+        },
+        "size": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "What the label says, e.g. \"0.33 l\"."
+        },
+        "kind": {
+          "type": "string",
+          "description": "Rough shape: bottle, can, carton, slab, pouch, box, tub, flowpack, roll, loaf, bun, jar, cup, bag, tray, fruit ..."
+        },
+        "family": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "shape": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dims": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 5
+          },
+          "description": "[W, D, H] in metres: width across the front (glTF x), depth (glTF z), height (glTF y)."
+        },
+        "file": {
+          "type": "string",
+          "pattern": "^[^/\\\\][^\\\\]*\\.glb$",
+          "description": "Path of the .glb, relative to this manifest."
+        },
+        "picture": {
+          "type": "string",
+          "pattern": "^[^/\\\\][^\\\\]*\\.(jpg|jpeg|png)$",
+          "description": "Optional: the colour picture as its own file (Roblox uploads mesh and picture separately)."
+        },
+        "triangles": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "age_18": {
+          "type": "boolean",
+          "description": "Sold to adults only (alcohol, tobacco, energy drinks where the law says so)."
+        },
+        "licence": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "colour": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$",
+          "description": "Optional main colour of the pack, for engines that draw a plain stand-in until the model loads (Roblox)."
+        },
+        "band": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$",
+          "description": "Optional label colour, the same use."
+        },
+        "render": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "A preview picture, relative to the manifest."
+        },
+        "price": {
+          "type": "object",
+          "description": "Suggested prices by currency, e.g. {\"eddies\": 12}; shops may ignore it.",
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      }
+    }
+  }
+}

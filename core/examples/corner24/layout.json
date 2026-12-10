@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "store": "corner24",
+  "coordinateSystem": {
+    "units": "meters",
+    "axes": "+X = right when standing on the street facing the shop; +Y = into the shop; +Z = up",
+    "origin": "floor level, on the shop-window line, in the middle of the door",
+    "yaw": "degrees about +Z, counter-clockwise seen from above. Interaction points: 0 = the player faces +Y. Shelves and packs: 0 = their fronts face -Y.",
+    "note": "The same shop as open77/world/example/make_example.py (its fixtures and shelf heights)."
+  },
+  "footprint": {
+    "salesFloor": { "min": [-3.0, 0.0, 0.0], "max": [3.0, 6.0, 3.0] }
+  },
+  "fixtures": {
+    "entranceDoor": { "min": [-0.9, -0.03, 0.0], "max": [0.9, 0.03, 2.3], "type": "automatic sliding, 2 leaves" },
+    "counter": { "min": [-2.85, 0.95, 0.0], "max": [-1.75, 2.45, 0.95] },
+    "gondola": { "min": [-0.3, 2.48, 0.0], "max": [0.3, 4.52, 1.6] },
+    "wallShelf": { "min": [2.6, 1.5, 0.0], "max": [3.0, 4.5, 2.0] },
+    "fridge": { "min": [-2.05, 5.22, 0.0], "max": [1.05, 6.0, 2.1] },
+    "orderScreen": { "position": [-2.98, 4.0, 1.4], "type": "a screen on the left wall where a player links a real store account" }
+  },
+  "interactionPoints": {
+    "entrance": { "position": [0.0, -0.8, 0.0], "yaw": 0, "radius": 1.5 },
+    "till": { "position": [-1.4, 1.7, 0.0], "yaw": 90, "radius": 1.7, "target": [-2.3, 1.7, 1.1], "use": "pay for in-game goods" },
+    "orderScreen": { "position": [-2.3, 4.0, 0.0], "yaw": 90, "radius": 1.2, "target": [-2.98, 4.0, 1.4], "use": "real orders through the shop's order provider (link, search, basket, checkout link)" },
+    "wineShelf": { "position": [2.0, 3.0, 0.0], "yaw": -90, "radius": 1.0, "ageRestricted": true }
+  },
+  "shelves": [
+    {
+      "id": "gondola-west",
+      "position": [-0.3, 3.5, 0.0], "yaw": -90, "width": 1.9, "depth": 0.28,
+      "levels": [
+        { "z": 0.12, "clear": 0.36, "products": [{ "product": "salted_crisps" }, { "product": "pretzel_sticks" }] },
+        { "z": 0.52, "clear": 0.36, "products": [{ "product": "milk_chocolate" }, { "product": "instant_noodles" }] },
+        { "z": 0.92, "clear": 0.36, "products": [{ "product": "salted_crisps" }, { "product": "milk_chocolate" }] },
+        { "z": 1.32, "clear": 0.36, "products": [{ "product": "pretzel_sticks" }, { "product": "instant_noodles" }] }
+      ]
+    },
+    {
+      "id": "gondola-east",
+      "position": [0.3, 3.5, 0.0], "yaw": 90, "width": 1.9, "depth": 0.28,
+      "levels": [
+        { "z": 0.12, "clear": 0.36, "products": [{ "product": "aa_batteries" }, { "product": "pocket_tissues" }] },
+        { "z": 0.52, "clear": 0.36, "products": [{ "product": "instant_noodles" }, { "product": "rice_ball" }] },
+        { "z": 0.92, "clear": 0.36, "products": [{ "product": "pocket_tissues" }, { "product": "aa_batteries" }] },
+        { "z": 1.32, "clear": 0.36, "products": [{ "product": "milk_chocolate" }, { "product": "pretzel_sticks" }] }
+      ]
+    },
+    {
+      "id": "wall",
+      "position": [2.6, 3.0, 0.0], "yaw": -90, "width": 2.9, "depth": 0.37,
+      "levels": [
+        { "z": 0.12, "clear": 0.36, "products": [{ "product": "water_still" }, { "product": "orange_juice" }] },
+        { "z": 0.52, "clear": 0.36, "products": [{ "product": "water_still" }, { "product": "iced_coffee" }] },
+        { "z": 0.92, "clear": 0.36, "products": [{ "product": "synth_beer" }, { "product": "red_wine" }] },
+        { "z": 1.32, "clear": 0.36, "products": [{ "product": "red_wine" }, { "product": "synth_beer" }] },
+        { "z": 1.72, "clear": 0.36, "products": [{ "product": "pocket_tissues" }, { "product": "aa_batteries" }] }
+      ]
+    },
+    {
+      "id": "fridge",
+      "position": [-0.5, 5.4, 0.0], "yaw": 0, "width": 2.9, "depth": 0.55,
+      "levels": [
+        { "z": 0.30, "clear": 0.42, "products": [{ "product": "cola_soda" }, { "product": "lemon_soda" }, { "product": "energy_drink" }] },
+        { "z": 0.75, "clear": 0.42, "products": [{ "product": "iced_coffee" }, { "product": "orange_juice" }, { "product": "water_still" }] },
+        { "z": 1.20, "clear": 0.42, "products": [{ "product": "ham_sandwich" }, { "product": "rice_ball" }, { "product": "cola_soda" }] },
+        { "z": 1.65, "clear": 0.42, "products": [{ "product": "energy_drink" }, { "product": "lemon_soda" }, { "product": "synth_beer" }] }
+      ]
+    }
+  ]
+}

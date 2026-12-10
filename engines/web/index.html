@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shop viewer</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #1b1d22; font: 14px/1.4 system-ui, sans-serif; color: #e8e9ec; }
+      #status, #info { position: fixed; left: 12px; padding: 6px 10px; background: rgb(0 0 0 / 55%); border-radius: 6px; pointer-events: none; }
+      #status { top: 12px; }
+      #info { bottom: 12px; }
+      #info:empty { display: none; }
+    </style>
+  </head>
+  <body>
+    <div id="status">Loading the shop...</div>
+    <div id="info"></div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

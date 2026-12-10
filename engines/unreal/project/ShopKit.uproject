@@ -1,0 +1,11 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "",
+	"Category": "",
+	"Description": "A shop built by engines/unreal/scripts from its GLB modules and goods (open77-shop-kit).",
+	"Plugins": [
+		{ "Name": "PythonScriptPlugin", "Enabled": true },
+		{ "Name": "EditorScriptingUtilities", "Enabled": true },
+		{ "Name": "InterchangeEditor", "Enabled": true, "SupportedTargetPlatforms": [ "Win64", "Linux", "Mac" ] }
+	]
+}

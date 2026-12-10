@@ -1,0 +1,8 @@
+local c = ProductLooks.colour("#ff8000", Color3.new(0, 0, 0))
+check("hex colour", near(c.R, 1) and near(c.G, 128 / 255) and near(c.B, 0))
+check("bad hex falls back", ProductLooks.colour("orange", Color3.new(0.5, 0.5, 0.5)).R == 0.5)
+check("nil falls back", ProductLooks.colour(nil, Color3.new(0.25, 0, 0)).R == 0.25)
+check("parts: box", ProductLooks.partCount({ kind = "box" }) == 3)
+check("parts: bottle with picture", ProductLooks.partCount({ kind = "bottle", picture = "1" }) == 5)
+check("parts: unknown kind is a box", ProductLooks.partCount({}) == 3)
+finish("ProductLooks")

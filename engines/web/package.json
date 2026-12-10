@@ -1,0 +1,20 @@
+{
+  "name": "shop-kit-web-viewer",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A minimal three.js viewer for a shop of the open77-shop-kit: loads the model manifest and the pick map, shows the goods on their shelves.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}

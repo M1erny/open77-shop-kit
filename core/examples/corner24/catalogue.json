@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "store": {"id": "corner24", "name": {"en": "Corner 24"}, "currency": "eddies"},
+  "notes": [
+    "The kit's demo shop: an invented corner shop with plainly generic goods. The same products as the OPEN//77 resource (open77/resources/shop/content/catalog.json), plus the fields the other engines use.",
+    "model = the id in the model manifest; providerSku = the same product at the mock order provider (core/provider)."
+  ],
+  "categories": [
+    {"id": "drinks", "name": {"en": "Drinks"}},
+    {"id": "snacks", "name": {"en": "Snacks"}},
+    {"id": "food", "name": {"en": "Food to go"}},
+    {"id": "home", "name": {"en": "Everyday things"}},
+    {"id": "adult", "name": {"en": "18+"}, "ageRestricted": true}
+  ],
+  "products": [
+    {"id": "water_still", "category": "drinks", "price": 3, "name": {"en": "Still Water 0.5 l"}, "model": "water_still", "providerSku": "MOCK-1001", "weightG": 520},
+    {"id": "cola_soda", "category": "drinks", "price": 4, "name": {"en": "Cola Soda, can"}, "model": "cola_soda", "providerSku": "MOCK-1002", "weightG": 350},
+    {"id": "lemon_soda", "category": "drinks", "price": 4, "name": {"en": "Lemon Soda, can"}, "model": "lemon_soda", "providerSku": "MOCK-1003", "weightG": 350},
+    {"id": "energy_drink", "category": "drinks", "price": 6, "name": {"en": "Energy Drink, can"}, "model": "energy_drink", "providerSku": "MOCK-1004", "weightG": 270},
+    {"id": "iced_coffee", "category": "drinks", "price": 7, "name": {"en": "Iced Coffee"}, "model": "iced_coffee", "providerSku": "MOCK-1005", "weightG": 260},
+    {"id": "orange_juice", "category": "drinks", "price": 8, "name": {"en": "Orange Juice 1 l"}, "model": "orange_juice", "providerSku": "MOCK-1006", "weightG": 1050},
+    {"id": "salted_crisps", "category": "snacks", "price": 5, "name": {"en": "Salted Crisps"}, "model": "salted_crisps", "providerSku": "MOCK-1007", "weightG": 150},
+    {"id": "pretzel_sticks", "category": "snacks", "price": 4, "name": {"en": "Pretzel Sticks"}, "model": "pretzel_sticks", "providerSku": "MOCK-1008", "weightG": 200},
+    {"id": "milk_chocolate", "category": "snacks", "price": 3, "name": {"en": "Milk Chocolate Bar"}, "model": "milk_chocolate", "providerSku": "MOCK-1009", "weightG": 100},
+    {"id": "instant_noodles", "category": "food", "price": 5, "name": {"en": "Instant Noodles Cup"}, "model": "instant_noodles", "providerSku": "MOCK-1010", "weightG": 80},
+    {"id": "ham_sandwich", "category": "food", "price": 9, "name": {"en": "Ham Sandwich"}, "model": "ham_sandwich", "providerSku": "MOCK-1011", "weightG": 220},
+    {"id": "rice_ball", "category": "food", "price": 6, "name": {"en": "Rice Ball"}, "model": "rice_ball", "providerSku": "MOCK-1012", "weightG": 120},
+    {"id": "aa_batteries", "category": "home", "price": 12, "name": {"en": "AA Batteries, 4 pack"}, "model": "aa_batteries", "providerSku": "MOCK-1013", "weightG": 100},
+    {"id": "pocket_tissues", "category": "home", "price": 2, "name": {"en": "Pocket Tissues"}, "model": "pocket_tissues", "providerSku": "MOCK-1014", "weightG": 40},
+    {"id": "synth_beer", "category": "adult", "price": 6, "name": {"en": "Synth Beer, can"}, "model": "synth_beer", "providerSku": "MOCK-1015", "weightG": 520, "ageRestricted": true},
+    {"id": "red_wine", "category": "adult", "price": 20, "name": {"en": "Red Wine 0.75 l"}, "model": "red_wine", "providerSku": "MOCK-1016", "weightG": 1300, "ageRestricted": true}
+  ]
+}

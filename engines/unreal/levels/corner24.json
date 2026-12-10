@@ -1,0 +1,16 @@
+{
+  "name": "Corner24",
+  "note": "The kit's demo shop. Make its modules first: blender -b --factory-startup -P open77/world/example/make_example.py -- open77/world/example/glb ; and its goods: python3 core/tools/make-stand-ins.py core/examples/corner24/stand-ins.json core/.build/stand-ins",
+  "modules": [
+    { "name": "Shell", "file": "../../../open77/world/example/glb/Corner24_Shell.glb", "solid": true },
+    { "name": "Fixtures", "file": "../../../open77/world/example/glb/Corner24_Fixtures.glb", "solid": true },
+    { "name": "Doors", "file": "../../../open77/world/example/glb/Corner24_Doors.glb", "solid": false }
+  ],
+  "goods": {
+    "manifest": "../../../core/.build/stand-ins/manifest.json",
+    "pickmap": "../../../core/examples/corner24/pickmap.json"
+  },
+  "lights": "../../../open77/world/example/glb/lights.json",
+  "start": { "position": [0.0, -1.5, 1.62], "yaw": 0 },
+  "exposure": 0.0
+}

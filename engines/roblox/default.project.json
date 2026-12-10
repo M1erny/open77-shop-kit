@@ -1,0 +1,12 @@
+{
+  "name": "ShopKit",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "ShopKit": { "$path": "src/shared/ShopKit" }
+    },
+    "ServerScriptService": {
+      "ShopKit": { "$path": "src/server/ShopKit" }
+    }
+  }
+}

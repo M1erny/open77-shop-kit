@@ -1,0 +1,17 @@
+{
+    "file_format_version": "1.1.2",
+    "layer": {
+        "name": "VK_LAYER_SHOPKIT_no_calibrated_timestamps",
+        "type": "GLOBAL",
+        "library_path": "./libshopkit_no_calibrated_ts.so",
+        "api_version": "1.3.0",
+        "implementation_version": "1",
+        "description": "Keeps calibrated host timestamps from running ahead of CLOCK_MONOTONIC (Unreal 5.9 preview's GPU timing check crashes with Mesa's Intel driver)",
+        "enable_environment": {
+            "SHOPKIT_CALIBRATED_TS_FIX": "1"
+        },
+        "disable_environment": {
+            "SHOPKIT_NO_VKLAYER": "1"
+        }
+    }
+}
