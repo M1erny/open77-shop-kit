@@ -1,6 +1,6 @@
 # Engines
 
-The same shop in every engine, from the same files: the model manifest (a `manifest.json` under `models/`, see `models/FORMAT.md`), the catalogue,
+The same shop in every engine, from the same files: the model manifest (`assets/manifest.json` or one you make with `models/`, format in `models/FORMAT.md`), the catalogue,
 and the pick map (`core/`). Each engine converts store-local metres (+X right seen from the street, +Y into the
 shop, +Z up) once, in one place:
 

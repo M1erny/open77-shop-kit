@@ -1,0 +1,57 @@
+# Build output, local state and downloads: never committed.
+node_modules/
+dist/
+.build/
+.work/
+build/
+build-world/
+out/
+__pycache__/
+*.pyc
+.venv/
+.uv/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.env
+!*.env.example
+*.local
+.roblox.local
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Binaries and tools you install yourself (the docs say where to get them)
+*.exe
+*.dll
+*.so
+*.so.*
+*.dylib
+*.archive
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+luau
+luau-analyze
+luau-compile
+rojo
+*.rbxl
+*.rbxlx
+*.rbxm
+*.uasset
+*.umap
+
+# Logs, editors, OS
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

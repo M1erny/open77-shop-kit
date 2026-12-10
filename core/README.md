@@ -5,7 +5,7 @@ the web viewer. One **order provider** interface connects the shop to a real sto
 
 | File | Says | Schema |
 |---|---|---|
-| `models/.../manifest.json` | each product's 3D model: size, file, 18+ ([models/FORMAT.md](../models/FORMAT.md)) | [model-manifest](schemas/model-manifest.schema.json) |
+| `manifest.json` (e.g. [`assets/manifest.json`](../assets/manifest.json)) | each product's 3D model: size, file, 18+ ([models/FORMAT.md](../models/FORMAT.md)) | [model-manifest](schemas/model-manifest.schema.json) |
 | `catalogue.json` | what the shop sells: categories, products, in-game prices | [catalogue](schemas/catalogue.schema.json) |
 | `layout.json` | where things stand: fixtures, interaction points, what goes on each shelf level | [layout](schemas/layout.schema.json) |
 | `pickmap.json` | every pack on the shelves: product, centre, size, yaw | [pickmap](schemas/pickmap.schema.json) |
@@ -17,7 +17,7 @@ The OPEN//77 resource's own `content/catalog.json` and `pickmap.json` are the sa
 Start from the demo, **Corner 24** (`examples/corner24/`): an invented corner shop with 16 generic products.
 
 ```sh
-# 1. models: plain stand-ins of the right size until you have real ones (or a real set's manifest.json under models/)
+# 1. models: plain stand-ins of the right size until you have real ones (or the CC0 goods' assets/manifest.json, or your own set's)
 python3 core/tools/make-stand-ins.py core/examples/corner24/stand-ins.json core/.build/stand-ins
 
 # 2. shelves -> pick map: every pack placed from the layout and the models' sizes

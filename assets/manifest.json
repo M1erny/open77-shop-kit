@@ -1,0 +1,2947 @@
+{
+ "note": "open77-shop-kit example goods: plain generic packs and fresh produce. CC0 1.0 (assets/LICENSE).",
+ "updated": "2026-12-10",
+ "count": 118,
+ "licence": "CC0-1.0",
+ "products": [
+  {
+   "id": "cola-033",
+   "brand": null,
+   "name": {
+    "en": "Cola",
+    "pl": "Cola"
+   },
+   "size": "0.33 l",
+   "kind": "can",
+   "dims": [
+    0.066,
+    0.066,
+    0.115
+   ],
+   "file": "goods/cola-033.glb",
+   "render": "renders/cola-033.jpg",
+   "triangles": 508,
+   "bytes": 37900,
+   "sha256": "84747e4c78f9f914f84a3ff26121d8d4f4ee813b800a6f1768abb275af0dd10f",
+   "source": {
+    "picture": "src/labels/cola-033.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "drink",
+    "soda"
+   ]
+  },
+  {
+   "id": "lemon-soda-033",
+   "brand": null,
+   "name": {
+    "en": "Lemon soda",
+    "pl": "Lemoniada gazowana"
+   },
+   "size": "0.33 l",
+   "kind": "can",
+   "dims": [
+    0.066,
+    0.066,
+    0.115
+   ],
+   "file": "goods/lemon-soda-033.glb",
+   "render": "renders/lemon-soda-033.jpg",
+   "triangles": 508,
+   "bytes": 49324,
+   "sha256": "c5c7770778fde339ecc6199e44eb0ccb8a615675c293bd684911a749b6404da1",
+   "source": {
+    "picture": "src/labels/lemon-soda-033.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "drink",
+    "soda"
+   ]
+  },
+  {
+   "id": "energy-05",
+   "brand": null,
+   "name": {
+    "en": "Energy drink",
+    "pl": "Napój energetyczny"
+   },
+   "size": "0.5 l",
+   "kind": "can",
+   "dims": [
+    0.066,
+    0.066,
+    0.168
+   ],
+   "file": "goods/energy-05.glb",
+   "render": "renders/energy-05.jpg",
+   "triangles": 508,
+   "bytes": 60748,
+   "sha256": "6d1d22da50268eab6fb6dc5fc5d43d7073107a05543a1d6edaa8cb29da8792a3",
+   "source": {
+    "picture": "src/labels/energy-05.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "drink",
+    "energy"
+   ]
+  },
+  {
+   "id": "iced-tea-05",
+   "brand": null,
+   "name": {
+    "en": "Iced tea peach",
+    "pl": "Herbata mrożona brzoskwinia"
+   },
+   "size": "0.5 l",
+   "kind": "bottle",
+   "dims": [
+    0.065,
+    0.065,
+    0.21
+   ],
+   "file": "goods/iced-tea-05.glb",
+   "render": "renders/iced-tea-05.jpg",
+   "triangles": 636,
+   "bytes": 39744,
+   "sha256": "e5158a3fe6da8cf1935db716b1a9154f93af76e9d22865bbdd9ae408ce2c04ea",
+   "source": {
+    "picture": "src/labels/iced-tea-05.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "drink",
+    "tea"
+   ]
+  },
+  {
+   "id": "water-05",
+   "brand": null,
+   "name": {
+    "en": "Still water",
+    "pl": "Woda niegazowana"
+   },
+   "size": "0.5 l",
+   "kind": "bottle",
+   "dims": [
+    0.065,
+    0.065,
+    0.205
+   ],
+   "file": "goods/water-05.glb",
+   "render": "renders/water-05.jpg",
+   "triangles": 700,
+   "bytes": 41384,
+   "sha256": "39595e2e131b8f729ad6ca8fcca073befac3dacf77b745418e3db63479da229d",
+   "source": {
+    "picture": "src/labels/water-05.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "drink",
+    "water"
+   ]
+  },
+  {
+   "id": "sparkling-water-15",
+   "brand": null,
+   "name": {
+    "en": "Sparkling water",
+    "pl": "Woda gazowana"
+   },
+   "size": "1.5 l",
+   "kind": "bottle",
+   "dims": [
+    0.09,
+    0.09,
+    0.315
+   ],
+   "file": "goods/sparkling-water-15.glb",
+   "render": "renders/sparkling-water-15.jpg",
+   "triangles": 636,
+   "bytes": 43120,
+   "sha256": "cb11691605714352a46e2d8f2012f8439a918eb128da6701cf875920fc45ce63",
+   "source": {
+    "picture": "src/labels/sparkling-water-15.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "drink",
+    "water"
+   ]
+  },
+  {
+   "id": "apple-juice-025",
+   "brand": null,
+   "name": {
+    "en": "Apple juice",
+    "pl": "Sok jabłkowy"
+   },
+   "size": "0.25 l",
+   "kind": "bottle",
+   "dims": [
+    0.058,
+    0.058,
+    0.19
+   ],
+   "file": "goods/apple-juice-025.glb",
+   "render": "renders/apple-juice-025.jpg",
+   "triangles": 572,
+   "bytes": 49280,
+   "sha256": "74579379c7a0ef8468794819d2b76c1fcb6170582dce232578dd179d0d770ea6",
+   "source": {
+    "picture": "src/labels/apple-juice-025.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "drink",
+    "juice"
+   ]
+  },
+  {
+   "id": "milk-1l",
+   "brand": null,
+   "name": {
+    "en": "Milk 2%",
+    "pl": "Mleko 2%"
+   },
+   "size": "1 l",
+   "kind": "carton",
+   "dims": [
+    0.072,
+    0.072,
+    0.245
+   ],
+   "file": "goods/milk-1l.glb",
+   "render": "renders/milk-1l.jpg",
+   "triangles": 28,
+   "bytes": 27536,
+   "sha256": "8c6b6472dd3d22d58fd3da694ea7de38c69e8cc0536a3d4739108f427daa15fb",
+   "source": {
+    "picture": "src/labels/milk-1l.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "dairy"
+   ]
+  },
+  {
+   "id": "orange-juice-1l",
+   "brand": null,
+   "name": {
+    "en": "Orange juice",
+    "pl": "Sok pomarańczowy"
+   },
+   "size": "1 l",
+   "kind": "carton",
+   "dims": [
+    0.072,
+    0.072,
+    0.245
+   ],
+   "file": "goods/orange-juice-1l.glb",
+   "render": "renders/orange-juice-1l.jpg",
+   "triangles": 28,
+   "bytes": 32436,
+   "sha256": "81947a32e084073eb714ddf5f69b1ea79df8f07d523f681af3c93c4fceaaffd7",
+   "source": {
+    "picture": "src/labels/orange-juice-1l.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "drink",
+    "juice"
+   ]
+  },
+  {
+   "id": "crisps-paprika",
+   "brand": null,
+   "name": {
+    "en": "Crisps paprika",
+    "pl": "Chipsy paprykowe"
+   },
+   "size": "140 g",
+   "kind": "bag",
+   "dims": [
+    0.19,
+    0.06,
+    0.27
+   ],
+   "file": "goods/crisps-paprika.glb",
+   "render": "renders/crisps-paprika.jpg",
+   "triangles": 1192,
+   "bytes": 66304,
+   "sha256": "d134a5a2d2e0fbdb25d0d55ec2169b70f845060f1fdb000ddf2c6a32c08e312e",
+   "source": {
+    "picture": "src/labels/crisps-paprika.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "snack",
+    "crisps"
+   ]
+  },
+  {
+   "id": "crisps-salted",
+   "brand": null,
+   "name": {
+    "en": "Crisps lightly salted",
+    "pl": "Chipsy solone"
+   },
+   "size": "140 g",
+   "kind": "bag",
+   "dims": [
+    0.19,
+    0.06,
+    0.27
+   ],
+   "file": "goods/crisps-salted.glb",
+   "render": "renders/crisps-salted.jpg",
+   "triangles": 1192,
+   "bytes": 69112,
+   "sha256": "7911aea6b13e7a434508ca4139d3aac077169324bd79c3e8ad0c3a123e96d3b3",
+   "source": {
+    "picture": "src/labels/crisps-salted.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "snack",
+    "crisps"
+   ]
+  },
+  {
+   "id": "crisps-tube-original",
+   "brand": null,
+   "name": {
+    "en": "Stacked crisps original",
+    "pl": "Chipsy w tubie"
+   },
+   "size": "165 g",
+   "kind": "tube",
+   "dims": [
+    0.075,
+    0.075,
+    0.235
+   ],
+   "file": "goods/crisps-tube-original.glb",
+   "render": "renders/crisps-tube-original.jpg",
+   "triangles": 188,
+   "bytes": 32384,
+   "sha256": "91ce13b4e0215c8313fe41ad303c8222b75127a7b489836d0ba69c9fc6c3d08d",
+   "source": {
+    "picture": "src/labels/crisps-tube-original.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "snack",
+    "crisps"
+   ]
+  },
+  {
+   "id": "choco-bar-50",
+   "brand": null,
+   "name": {
+    "en": "Chocolate bar caramel",
+    "pl": "Baton czekoladowy z karmelem"
+   },
+   "size": "50 g",
+   "kind": "bar",
+   "dims": [
+    0.13,
+    0.04,
+    0.018
+   ],
+   "file": "goods/choco-bar-50.glb",
+   "render": "renders/choco-bar-50.jpg",
+   "triangles": 1088,
+   "bytes": 61756,
+   "sha256": "5b7233f6a1d64a56a6b3ab911277b64f9993d5801202873678b769a250557730",
+   "source": {
+    "picture": "src/labels/choco-bar-50.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "sweets",
+    "bar"
+   ]
+  },
+  {
+   "id": "wafer-40",
+   "brand": null,
+   "name": {
+    "en": "Hazelnut wafer",
+    "pl": "Wafel orzechowy"
+   },
+   "size": "40 g",
+   "kind": "bar",
+   "dims": [
+    0.15,
+    0.045,
+    0.02
+   ],
+   "file": "goods/wafer-40.glb",
+   "render": "renders/wafer-40.jpg",
+   "triangles": 1088,
+   "bytes": 69616,
+   "sha256": "4d22ce45da0c3fbd28547bf4b90048c024735af5fcced8921b1603f1316e9e9b",
+   "source": {
+    "picture": "src/labels/wafer-40.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "sweets",
+    "bar"
+   ]
+  },
+  {
+   "id": "mints-roll",
+   "brand": null,
+   "name": {
+    "en": "Mints extra fresh",
+    "pl": "Miętówki"
+   },
+   "size": "38 g",
+   "kind": "roll",
+   "dims": [
+    0.075,
+    0.018,
+    0.018
+   ],
+   "file": "goods/mints-roll.glb",
+   "render": "renders/mints-roll.jpg",
+   "triangles": 332,
+   "bytes": 43104,
+   "sha256": "239a8b664a7e18fe76fb9f46a81d2d00a24edd57cc2f61db69b226b6527f72b5",
+   "source": {
+    "picture": "src/labels/mints-roll.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "sweets"
+   ]
+  },
+  {
+   "id": "lolly-strawberry",
+   "brand": null,
+   "name": {
+    "en": "Strawberry lollipop",
+    "pl": "Lizak truskawkowy"
+   },
+   "size": "12 g",
+   "kind": "lollipop",
+   "dims": [
+    0.032,
+    0.032,
+    0.11
+   ],
+   "file": "goods/lolly-strawberry.glb",
+   "render": "renders/lolly-strawberry.jpg",
+   "triangles": 512,
+   "bytes": 38184,
+   "sha256": "e0c9a4694335358617ed45248204754f7d6a9dad0c360540e5bf2e6b32f0bc27",
+   "source": {
+    "picture": "src/labels/lolly-strawberry.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "sweets"
+   ]
+  },
+  {
+   "id": "fruit-gums",
+   "brand": null,
+   "name": {
+    "en": "Fruit gums",
+    "pl": "Żelki owocowe"
+   },
+   "size": "100 g",
+   "kind": "pouch",
+   "dims": [
+    0.14,
+    0.04,
+    0.2
+   ],
+   "file": "goods/fruit-gums.glb",
+   "render": "renders/fruit-gums.jpg",
+   "triangles": 1140,
+   "bytes": 71936,
+   "sha256": "d28f8d004ce927e69cfa877fee81f8d7e483313fcd4e3edee7f687af518c3a53",
+   "source": {
+    "picture": "src/labels/fruit-gums.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "sweets"
+   ]
+  },
+  {
+   "id": "nut-mix",
+   "brand": null,
+   "name": {
+    "en": "Nut mix roasted",
+    "pl": "Mieszanka orzechów"
+   },
+   "size": "100 g",
+   "kind": "pouch",
+   "dims": [
+    0.13,
+    0.045,
+    0.19
+   ],
+   "file": "goods/nut-mix.glb",
+   "render": "renders/nut-mix.jpg",
+   "triangles": 1140,
+   "bytes": 64380,
+   "sha256": "880622f2e8082a757f64a7058eddb5a2e1081a447e4abab8b652d18feea6ad8f",
+   "source": {
+    "picture": "src/labels/nut-mix.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "snack",
+    "nuts"
+   ]
+  },
+  {
+   "id": "butter-biscuits",
+   "brand": null,
+   "name": {
+    "en": "Butter biscuits",
+    "pl": "Herbatniki maślane"
+   },
+   "size": "200 g",
+   "kind": "box",
+   "dims": [
+    0.19,
+    0.05,
+    0.12
+   ],
+   "file": "goods/butter-biscuits.glb",
+   "render": "renders/butter-biscuits.jpg",
+   "triangles": 12,
+   "bytes": 43040,
+   "sha256": "ada7c4f4bea4a75689cf0be5a3bc53a6b712ff4b3ca934e767729c5347fcc700",
+   "source": {
+    "picture": "src/labels/butter-biscuits.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "sweets",
+    "biscuits"
+   ]
+  },
+  {
+   "id": "corn-flakes",
+   "brand": null,
+   "name": {
+    "en": "Corn flakes",
+    "pl": "Płatki kukurydziane"
+   },
+   "size": "500 g",
+   "kind": "box",
+   "dims": [
+    0.195,
+    0.07,
+    0.29
+   ],
+   "file": "goods/corn-flakes.glb",
+   "render": "renders/corn-flakes.jpg",
+   "triangles": 12,
+   "bytes": 37772,
+   "sha256": "01b5965cece8676276277dd7fcd3dd7f973cc72c281224d02a5ad74c17a3d4a7",
+   "source": {
+    "picture": "src/labels/corn-flakes.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "breakfast"
+   ]
+  },
+  {
+   "id": "green-tea",
+   "brand": null,
+   "name": {
+    "en": "Green tea, 20 bags",
+    "pl": "Herbata zielona, 20 torebek"
+   },
+   "size": "20 x 1.5 g",
+   "kind": "box",
+   "dims": [
+    0.135,
+    0.065,
+    0.075
+   ],
+   "file": "goods/green-tea.glb",
+   "render": "renders/green-tea.jpg",
+   "triangles": 12,
+   "bytes": 43476,
+   "sha256": "e4620e0d1b03dc60211e6fdde52a2f3d5c2f691dd52bc8aa20a31a564f8708d3",
+   "source": {
+    "picture": "src/labels/green-tea.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "tea"
+   ]
+  },
+  {
+   "id": "yogurt-strawberry",
+   "brand": null,
+   "name": {
+    "en": "Strawberry yogurt",
+    "pl": "Jogurt truskawkowy"
+   },
+   "size": "150 g",
+   "kind": "tub",
+   "dims": [
+    0.075,
+    0.075,
+    0.08
+   ],
+   "file": "goods/yogurt-strawberry.glb",
+   "render": "renders/yogurt-strawberry.jpg",
+   "triangles": 316,
+   "bytes": 44864,
+   "sha256": "5a53453ad0a82022f8bbfc779ef455acaf09cfd5fab1c1cc6bb715c20fecf48d",
+   "source": {
+    "picture": "src/labels/yogurt-strawberry.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "dairy"
+   ]
+  },
+  {
+   "id": "noodle-cup",
+   "brand": null,
+   "name": {
+    "en": "Instant noodles chicken",
+    "pl": "Zupka w kubku kurczak"
+   },
+   "size": "65 g",
+   "kind": "tub",
+   "dims": [
+    0.095,
+    0.095,
+    0.105
+   ],
+   "file": "goods/noodle-cup.glb",
+   "render": "renders/noodle-cup.jpg",
+   "triangles": 252,
+   "bytes": 36140,
+   "sha256": "60ab057aecd152a7edf74d872c1f45378f4a9b28e0cf79f9fcbdcfe6255a5377",
+   "source": {
+    "picture": "src/labels/noodle-cup.png",
+    "made_by": "models/tools/make_label.py + make_pack.py"
+   },
+   "age_18": false,
+   "tags": [
+    "meal"
+   ]
+  },
+  {
+   "id": "apples-gala",
+   "brand": null,
+   "name": {
+    "en": "Apples gala"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.153,
+    0.1514,
+    0.0758
+   ],
+   "file": "produce/apples-gala.glb",
+   "render": "renders/apples-gala.jpg",
+   "triangles": 3336,
+   "bytes": 133188,
+   "sha256": "adae4d5cc59b20b369a1347d0c388dd15612493b5e9cc7148d34e16c518a925b",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "aubergine",
+   "brand": null,
+   "name": {
+    "en": "Aubergine"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2414,
+    0.0748,
+    0.0735
+   ],
+   "file": "produce/aubergine.glb",
+   "render": "renders/aubergine.jpg",
+   "triangles": 999,
+   "bytes": 37560,
+   "sha256": "db5d34c16c3e6d450594a2148f43591b6f99d1974f5861d49c2cf8b74c16f366",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "avocado-green",
+   "brand": null,
+   "name": {
+    "en": "Avocado green"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1094,
+    0.0763,
+    0.0751
+   ],
+   "file": "produce/avocado-green.glb",
+   "render": "renders/avocado-green.jpg",
+   "triangles": 774,
+   "bytes": 36128,
+   "sha256": "1bf02b22534d25843f276413463782b135c5a04915f621688ce3e9c6db998227",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "avocado-hass-2",
+   "brand": null,
+   "name": {
+    "en": "Avocado hass 2"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1028,
+    0.1433,
+    0.0702
+   ],
+   "file": "produce/avocado-hass-2.glb",
+   "render": "renders/avocado-hass-2.jpg",
+   "triangles": 1548,
+   "bytes": 76760,
+   "sha256": "0faa05f68cab52112cbf4adfeea5f59e22da0f85b8661667a52939362f76695c",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "avocado-hass",
+   "brand": null,
+   "name": {
+    "en": "Avocado hass"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.0975,
+    0.0704,
+    0.0702
+   ],
+   "file": "produce/avocado-hass.glb",
+   "render": "renders/avocado-hass.jpg",
+   "triangles": 774,
+   "bytes": 52916,
+   "sha256": "e4d2b0a2a812d3e9da571354e4ba808449ff28e5a931a36eb871b8067e3b36e9",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "baguette-garlic",
+   "brand": null,
+   "name": {
+    "en": "Baguette garlic"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.3,
+    0.07,
+    0.0554
+   ],
+   "file": "produce/baguette-garlic.glb",
+   "render": "renders/baguette-garlic.jpg",
+   "triangles": 1404,
+   "bytes": 50040,
+   "sha256": "8d832e5d0c0f0251629b9f9b5946b71fbf4b69100adf56f24b6e45c4a83ae5d9",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "baguette",
+   "brand": null,
+   "name": {
+    "en": "Baguette"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.58,
+    0.065,
+    0.0576
+   ],
+   "file": "produce/baguette.glb",
+   "render": "renders/baguette.jpg",
+   "triangles": 2268,
+   "bytes": 68008,
+   "sha256": "acae852eb06d1f5ebe8a6b066e5348d8019fde9875a736bbbde46dcd1e1896ec",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "bananas",
+   "brand": null,
+   "name": {
+    "en": "Bananas"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2193,
+    0.229,
+    0.0742
+   ],
+   "file": "produce/bananas.glb",
+   "render": "renders/bananas.jpg",
+   "triangles": 1388,
+   "bytes": 59624,
+   "sha256": "dd9ea5a0747dac6f09bb7d733ff830181abb2ea547343b152eabd476dfe76c48",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "beetroots",
+   "brand": null,
+   "name": {
+    "en": "Beetroots"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.226,
+    0.1105,
+    0.0657
+   ],
+   "file": "produce/beetroots.glb",
+   "render": "renders/beetroots.jpg",
+   "triangles": 1488,
+   "bytes": 63360,
+   "sha256": "d02fd2d53b74360aa6ad160da6fc84f691b322e540c38763d9f85a45eccc9c3a",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "broccoli",
+   "brand": null,
+   "name": {
+    "en": "Broccoli"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1511,
+    0.1309,
+    0.1358
+   ],
+   "file": "produce/broccoli.glb",
+   "render": "renders/broccoli.jpg",
+   "triangles": 1248,
+   "bytes": 76972,
+   "sha256": "5704429c28a9c3b1430daa5777f47fcdec43c7384725ef72f0b78f19fee805a1",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "butternut",
+   "brand": null,
+   "name": {
+    "en": "Butternut"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.276,
+    0.1079,
+    0.1063
+   ],
+   "file": "produce/butternut.glb",
+   "render": "renders/butternut.jpg",
+   "triangles": 776,
+   "bytes": 32660,
+   "sha256": "ea9f7f1b952a41b57de0d0900b04111dfd6d77e597ae6ced38e4509b1c4565fb",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "cabbage-peking",
+   "brand": null,
+   "name": {
+    "en": "Cabbage peking"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2926,
+    0.1088,
+    0.1176
+   ],
+   "file": "produce/cabbage-peking.glb",
+   "render": "renders/cabbage-peking.jpg",
+   "triangles": 1012,
+   "bytes": 47276,
+   "sha256": "2eaddab9a445538c03ed9355cf1a68e426870b63c83b3df14955f80a40cc1f2e",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "cabbage-white",
+   "brand": null,
+   "name": {
+    "en": "Cabbage white"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1557,
+    0.1555,
+    0.137
+   ],
+   "file": "produce/cabbage-white.glb",
+   "render": "renders/cabbage-white.jpg",
+   "triangles": 1312,
+   "bytes": 61820,
+   "sha256": "bcf4ff84de5ba243dc224d6634410ee6e1f46a3cef9567bdada693dfd52fa218",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "carrots",
+   "brand": null,
+   "name": {
+    "en": "Carrots"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1937,
+    0.1217,
+    0.0284
+   ],
+   "file": "produce/carrots.glb",
+   "render": "renders/carrots.jpg",
+   "triangles": 1152,
+   "bytes": 54120,
+   "sha256": "e8bb5a001b8c1c68a2ceaaf882c46ea4e456d277eb41d0dd21005b16c6cdb5dd",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "celeriac",
+   "brand": null,
+   "name": {
+    "en": "Celeriac"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1093,
+    0.113,
+    0.1329
+   ],
+   "file": "produce/celeriac.glb",
+   "render": "renders/celeriac.jpg",
+   "triangles": 930,
+   "bytes": 76088,
+   "sha256": "ab172aaa631f6036f64eed6e45e2dd4cbc4c2f3b31a9b6739f7e81d7899c8cf7",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "celery",
+   "brand": null,
+   "name": {
+    "en": "Celery"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.3667,
+    0.0919,
+    0.0475
+   ],
+   "file": "produce/celery.glb",
+   "render": "renders/celery.jpg",
+   "triangles": 2208,
+   "bytes": 105760,
+   "sha256": "098700ceafc94db8b036b0c39ed94e3ef3901e05b3c14ada6d9675783babb102",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "chillies",
+   "brand": null,
+   "name": {
+    "en": "Chillies"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.138,
+    0.098,
+    0.035
+   ],
+   "file": "produce/chillies.glb",
+   "render": "renders/chillies.jpg",
+   "triangles": 2081,
+   "bytes": 81664,
+   "sha256": "62b8215a96b6120d6ab8751868e620c971bdf7de86510b20f6dead3fe75a2106",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "chives",
+   "brand": null,
+   "name": {
+    "en": "Chives"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2991,
+    0.0465,
+    0.0306
+   ],
+   "file": "produce/chives.glb",
+   "render": "renders/chives.jpg",
+   "triangles": 1392,
+   "bytes": 85368,
+   "sha256": "f8fa45062869f48af8462fb6ce3ef539ac1d4ac030c2c7effa455d8e0092e11e",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "ciabatta-roll",
+   "brand": null,
+   "name": {
+    "en": "Ciabatta roll"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1206,
+    0.0904,
+    0.0471
+   ],
+   "file": "produce/ciabatta-roll.glb",
+   "render": "renders/ciabatta-roll.jpg",
+   "triangles": 1224,
+   "bytes": 63892,
+   "sha256": "2958075deb290b0105b7b0c66da9a48ecc9c58f1c9f428bc241220ea2e37e9cd",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "ciabatta",
+   "brand": null,
+   "name": {
+    "en": "Ciabatta"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2612,
+    0.1206,
+    0.0624
+   ],
+   "file": "produce/ciabatta.glb",
+   "render": "renders/ciabatta.jpg",
+   "triangles": 1496,
+   "bytes": 74892,
+   "sha256": "840674fc83f14b5f1c750e0dae6697443e37934199ed225ce54cd0ec2c4073c2",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "coriander-pot",
+   "brand": null,
+   "name": {
+    "en": "Coriander pot"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2945,
+    0.2898,
+    0.2849
+   ],
+   "file": "produce/coriander-pot.glb",
+   "render": "renders/coriander-pot.jpg",
+   "triangles": 3048,
+   "bytes": 157564,
+   "sha256": "e1ad518e24506bd7fd9c3645d14d1029ad2139710ee4e2fa3881f53a00cb6bd4",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "corn",
+   "brand": null,
+   "name": {
+    "en": "Corn"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.3319,
+    0.0569,
+    0.0655
+   ],
+   "file": "produce/corn.glb",
+   "render": "renders/corn.jpg",
+   "triangles": 1138,
+   "bytes": 78284,
+   "sha256": "a9166194aa50cf23853c3a785ec2a5529a3569b02643e875f98f0f0e76bd733e",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "courgette",
+   "brand": null,
+   "name": {
+    "en": "Courgette"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.244,
+    0.0517,
+    0.0502
+   ],
+   "file": "produce/courgette.glb",
+   "render": "renders/courgette.jpg",
+   "triangles": 742,
+   "bytes": 45908,
+   "sha256": "8dcbb46d0ad532086ac1b77df1c7c6798a5d3a70a17ec73e1710d7803b40eaa2",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "cucumber-long",
+   "brand": null,
+   "name": {
+    "en": "Cucumber long"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.33,
+    0.0517,
+    0.0462
+   ],
+   "file": "produce/cucumber-long.glb",
+   "render": "renders/cucumber-long.jpg",
+   "triangles": 784,
+   "bytes": 33972,
+   "sha256": "d6b431d9f31fed2f679add782aceb7b46403006daa72a6335bd5e924b8c83a91",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "cucumbers-field",
+   "brand": null,
+   "name": {
+    "en": "Cucumbers field"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1281,
+    0.1178,
+    0.0382
+   ],
+   "file": "produce/cucumbers-field.glb",
+   "render": "renders/cucumbers-field.jpg",
+   "triangles": 1842,
+   "bytes": 72108,
+   "sha256": "2960a325a1ea059bbc59c98f663dbd8c97af958f4b2ce5965fc5cda4db51f168",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "dill",
+   "brand": null,
+   "name": {
+    "en": "Dill"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2615,
+    0.0924,
+    0.0393
+   ],
+   "file": "produce/dill.glb",
+   "render": "renders/dill.jpg",
+   "triangles": 2632,
+   "bytes": 146696,
+   "sha256": "bcbe7b0f125fd7c0b90c285f3a6580f6732a7428ed673925eca177de48cdbe72",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "donut-chocolate",
+   "brand": null,
+   "name": {
+    "en": "Donut chocolate"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.095,
+    0.0952,
+    0.0292
+   ],
+   "file": "produce/donut-chocolate.glb",
+   "render": "renders/donut-chocolate.jpg",
+   "triangles": 1280,
+   "bytes": 47052,
+   "sha256": "7d5d97b793b6d6db70ae44852990ef0768f7268814d6c599202302005067fba4",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "donut-glazed",
+   "brand": null,
+   "name": {
+    "en": "Donut glazed"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.095,
+    0.0952,
+    0.0292
+   ],
+   "file": "produce/donut-glazed.glb",
+   "render": "renders/donut-glazed.jpg",
+   "triangles": 1280,
+   "bytes": 50588,
+   "sha256": "e60c9c910dfdb60c5fb2902d626330459f1fede949a936ee62276d2ff279c569",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "fig",
+   "brand": null,
+   "name": {
+    "en": "Fig"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.0516,
+    0.0516,
+    0.0727
+   ],
+   "file": "produce/fig.glb",
+   "render": "renders/fig.jpg",
+   "triangles": 574,
+   "bytes": 30948,
+   "sha256": "2ce60e2348a755a4fa619adbe3f7940f6062c8deef2a740eb813a6dbe6684d44",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "garlic",
+   "brand": null,
+   "name": {
+    "en": "Garlic"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.0573,
+    0.0578,
+    0.0688
+   ],
+   "file": "produce/garlic.glb",
+   "render": "renders/garlic.jpg",
+   "triangles": 738,
+   "bytes": 48468,
+   "sha256": "290644ad9d935a3c3431adca87f6a51862e5184884fbf8db635e81a98bf2687b",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "ginger",
+   "brand": null,
+   "name": {
+    "en": "Ginger"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.125,
+    0.0755,
+    0.0257
+   ],
+   "file": "produce/ginger.glb",
+   "render": "renders/ginger.jpg",
+   "triangles": 600,
+   "bytes": 32820,
+   "sha256": "d8ad6593810fc823694a8820f7ecac2a8a9f074eba012c109a189a8836e1644f",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "gourd-large",
+   "brand": null,
+   "name": {
+    "en": "Gourd large"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1843,
+    0.1829,
+    0.1807
+   ],
+   "file": "produce/gourd-large.glb",
+   "render": "renders/gourd-large.jpg",
+   "triangles": 1110,
+   "bytes": 61236,
+   "sha256": "73792c76a962643b7ee0d5170fbda93a666914e8964964b6a08b6910d1012540",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "gourds",
+   "brand": null,
+   "name": {
+    "en": "Gourds"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2504,
+    0.089,
+    0.1396
+   ],
+   "file": "produce/gourds.glb",
+   "render": "renders/gourds.jpg",
+   "triangles": 1811,
+   "bytes": 74572,
+   "sha256": "de0c34e403c79dad32df8a1a2c466aa46bdee70177d5398d2d2ad5c946538597",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "grapefruit-green",
+   "brand": null,
+   "name": {
+    "en": "Grapefruit green"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1014,
+    0.0986,
+    0.0908
+   ],
+   "file": "produce/grapefruit-green.glb",
+   "render": "renders/grapefruit-green.jpg",
+   "triangles": 720,
+   "bytes": 51052,
+   "sha256": "26e5ef85c0ab196140c787f4190f2700f66ea8dc37d605915906096e9c519976",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "grapefruit-red",
+   "brand": null,
+   "name": {
+    "en": "Grapefruit red"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1017,
+    0.1001,
+    0.0938
+   ],
+   "file": "produce/grapefruit-red.glb",
+   "render": "renders/grapefruit-red.jpg",
+   "triangles": 720,
+   "bytes": 54112,
+   "sha256": "35ce6c5f9dfa9cd5c94abaf88a2d43035af45e25e71db0dfde0ccabc22f9c333",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "grapes-dark",
+   "brand": null,
+   "name": {
+    "en": "Grapes dark"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2021,
+    0.0865,
+    0.0732
+   ],
+   "file": "produce/grapes-dark.glb",
+   "render": "renders/grapes-dark.jpg",
+   "triangles": 3610,
+   "bytes": 145800,
+   "sha256": "5cbe8eb8d426c6f9e05afabdc9764e808c1afa2656fa81a6aea34e42be2e0e72",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "green-beans",
+   "brand": null,
+   "name": {
+    "en": "Green beans"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1465,
+    0.1202,
+    0.0134
+   ],
+   "file": "produce/green-beans.glb",
+   "render": "renders/green-beans.jpg",
+   "triangles": 1440,
+   "bytes": 63080,
+   "sha256": "9079908b39e25401ccb4f853ac0fb629ab5b99a37c46e0befb2f84a034d8c1cb",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "hokkaido",
+   "brand": null,
+   "name": {
+    "en": "Hokkaido"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1564,
+    0.155,
+    0.1366
+   ],
+   "file": "produce/hokkaido.glb",
+   "render": "renders/hokkaido.jpg",
+   "triangles": 930,
+   "bytes": 53012,
+   "sha256": "c62e61f95b6ecb8b7361f1741b6500261113da6e6ac1c18c1c2ea9aaddfc74d5",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "kaiser",
+   "brand": null,
+   "name": {
+    "en": "Kaiser"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1002,
+    0.1002,
+    0.0519
+   ],
+   "file": "produce/kaiser.glb",
+   "render": "renders/kaiser.jpg",
+   "triangles": 1848,
+   "bytes": 64868,
+   "sha256": "5f394d1211ae3357639c446db6b53faa91e3e9d82c617fcdff7466b5d497598b",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "kaki",
+   "brand": null,
+   "name": {
+    "en": "Kaki"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.0791,
+    0.0792,
+    0.0655
+   ],
+   "file": "produce/kaki.glb",
+   "render": "renders/kaki.jpg",
+   "triangles": 822,
+   "bytes": 49920,
+   "sha256": "5a07974f402b659e4bb0d673f7390d7dd98d682a1f4f5368cd9440f1925bfb21",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "kiwi-3",
+   "brand": null,
+   "name": {
+    "en": "Kiwi 3"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.0761,
+    0.1636,
+    0.0527
+   ],
+   "file": "produce/kiwi-3.glb",
+   "render": "renders/kiwi-3.jpg",
+   "triangles": 1716,
+   "bytes": 75360,
+   "sha256": "4d9bd3b7c1042bf3c0be4b84d274623f534b3eadb32c2bc924eaa076727ea2b7",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "kiwi",
+   "brand": null,
+   "name": {
+    "en": "Kiwi"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.0723,
+    0.05,
+    0.0526
+   ],
+   "file": "produce/kiwi.glb",
+   "render": "renders/kiwi.jpg",
+   "triangles": 572,
+   "bytes": 45032,
+   "sha256": "75e4b07768c1f890f0238d229d91b6c9bb328830519b14d08acaf9d039f69389",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "kohlrabi",
+   "brand": null,
+   "name": {
+    "en": "Kohlrabi"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.0861,
+    0.0843,
+    0.0887
+   ],
+   "file": "produce/kohlrabi.glb",
+   "render": "renders/kohlrabi.jpg",
+   "triangles": 915,
+   "bytes": 41588,
+   "sha256": "faf8bb03004f83a2fb1512411ee2c7515ede5dd326b9ea473be5d5b75d8d3b24",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "leek",
+   "brand": null,
+   "name": {
+    "en": "Leek"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.4298,
+    0.1796,
+    0.0374
+   ],
+   "file": "produce/leek.glb",
+   "render": "renders/leek.jpg",
+   "triangles": 564,
+   "bytes": 41888,
+   "sha256": "dbf5d35b475b6169953e201142f5e9b841625cfc85b29f6738419750910492db",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "lemon",
+   "brand": null,
+   "name": {
+    "en": "Lemon"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.0942,
+    0.0651,
+    0.0635
+   ],
+   "file": "produce/lemon.glb",
+   "render": "renders/lemon.jpg",
+   "triangles": 720,
+   "bytes": 56156,
+   "sha256": "12ad51dc95a78b4ff1adc1cc1298ad8da2f4e3caabe8ec95faf1f25bbf526d25",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "lemons-3",
+   "brand": null,
+   "name": {
+    "en": "Lemons 3"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1,
+    0.2015,
+    0.0667
+   ],
+   "file": "produce/lemons-3.glb",
+   "render": "renders/lemons-3.jpg",
+   "triangles": 2160,
+   "bytes": 88112,
+   "sha256": "f289464d88eed862c4cf1b52a75e562ff7fc40fd7fbb01126b398d3222eb4fe8",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "loaf-country",
+   "brand": null,
+   "name": {
+    "en": "Loaf country"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2711,
+    0.1606,
+    0.1031
+   ],
+   "file": "produce/loaf-country.glb",
+   "render": "renders/loaf-country.jpg",
+   "triangles": 1848,
+   "bytes": 84836,
+   "sha256": "636cd47f613d73ba5937ab8d421affd69f2f5146de4d0fb3695d8191287e10aa",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "loaf-protein",
+   "brand": null,
+   "name": {
+    "en": "Loaf protein"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2004,
+    0.0952,
+    0.0864
+   ],
+   "file": "produce/loaf-protein.glb",
+   "render": "renders/loaf-protein.jpg",
+   "triangles": 1848,
+   "bytes": 77356,
+   "sha256": "b56e73631001cdfa83b84283f1c4ee2874be62bcdfa8a21fdb80b0de59d79dd5",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "loaf-round",
+   "brand": null,
+   "name": {
+    "en": "Loaf round"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2108,
+    0.2058,
+    0.1079
+   ],
+   "file": "produce/loaf-round.glb",
+   "render": "renders/loaf-round.jpg",
+   "triangles": 1848,
+   "bytes": 81332,
+   "sha256": "4d63c9ffcb0e33b38a0f7d7c5e46cdd75763cf5840696b90a37c1d17d705fb56",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "mango",
+   "brand": null,
+   "name": {
+    "en": "Mango"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1312,
+    0.0891,
+    0.073
+   ],
+   "file": "produce/mango.glb",
+   "render": "renders/mango.jpg",
+   "triangles": 834,
+   "bytes": 44276,
+   "sha256": "2f651cdf0676d3b0424c0c6abb66d8cd7b0d97a80933ad40a387979fb4bedab2",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "melon-yellow",
+   "brand": null,
+   "name": {
+    "en": "Melon yellow"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2179,
+    0.1347,
+    0.1425
+   ],
+   "file": "produce/melon-yellow.glb",
+   "render": "renders/melon-yellow.jpg",
+   "triangles": 884,
+   "bytes": 51276,
+   "sha256": "ea46a473530031d30dc91b4c89165c5d8aae0ac86a8aa9a54f9a8e093ab389ac",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "mint-pot",
+   "brand": null,
+   "name": {
+    "en": "Mint pot"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2812,
+    0.2765,
+    0.2439
+   ],
+   "file": "produce/mint-pot.glb",
+   "render": "renders/mint-pot.jpg",
+   "triangles": 3496,
+   "bytes": 171768,
+   "sha256": "505c6494b3baf1ca742ea364d4537e77b5a03abefa829b6312e0ea7deb728251",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "mushrooms-brown",
+   "brand": null,
+   "name": {
+    "en": "Mushrooms brown"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.178,
+    0.1279,
+    0.0825
+   ],
+   "file": "produce/mushrooms-brown.glb",
+   "render": "renders/mushrooms-brown.jpg",
+   "triangles": 2888,
+   "bytes": 106520,
+   "sha256": "063fb8be3cdf7ffe666dcc31f88690de107642601ac67f0c8279effff8d38803",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "mushrooms-grill",
+   "brand": null,
+   "name": {
+    "en": "Mushrooms grill"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.208,
+    0.138,
+    0.0553
+   ],
+   "file": "produce/mushrooms-grill.glb",
+   "render": "renders/mushrooms-grill.jpg",
+   "triangles": 1004,
+   "bytes": 48132,
+   "sha256": "eae158b0b805129bac998e657d11c22ea61c75d315cf40547c01ae88f5630e77",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "mushrooms-white",
+   "brand": null,
+   "name": {
+    "en": "Mushrooms white"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.178,
+    0.123,
+    0.0832
+   ],
+   "file": "produce/mushrooms-white.glb",
+   "render": "renders/mushrooms-white.jpg",
+   "triangles": 2768,
+   "bytes": 103028,
+   "sha256": "dc95f958be609d3e7302ddbfc4a29464f08312585b022a78e0d59d52ef1d98f7",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "onion",
+   "brand": null,
+   "name": {
+    "en": "Onion"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.0758,
+    0.0711,
+    0.0937
+   ],
+   "file": "produce/onion.glb",
+   "render": "renders/onion.jpg",
+   "triangles": 686,
+   "bytes": 61648,
+   "sha256": "e74b5dd31345a22428e70b79a323d109477bd6976cf5c5bd7642deb7ce3f11d5",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "oranges-3",
+   "brand": null,
+   "name": {
+    "en": "Oranges 3"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2379,
+    0.0793,
+    0.0744
+   ],
+   "file": "produce/oranges-3.glb",
+   "render": "renders/oranges-3.jpg",
+   "triangles": 2160,
+   "bytes": 84512,
+   "sha256": "3389420d1254675ae67132ef5e73a535c72dd2aa459081346d6d0a08f4c2ba4d",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "oranges",
+   "brand": null,
+   "name": {
+    "en": "Oranges"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1577,
+    0.1574,
+    0.0744
+   ],
+   "file": "produce/oranges.glb",
+   "render": "renders/oranges.jpg",
+   "triangles": 2880,
+   "bytes": 108564,
+   "sha256": "23d7337eb469d5ff62ce5a3887eda78bbe54b47d9f3ae491f5e3537188ca621f",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "oyster-mushrooms",
+   "brand": null,
+   "name": {
+    "en": "Oyster mushrooms"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1894,
+    0.1328,
+    0.0547
+   ],
+   "file": "produce/oyster-mushrooms.glb",
+   "render": "renders/oyster-mushrooms.jpg",
+   "triangles": 1080,
+   "bytes": 59980,
+   "sha256": "b02937b30e19fe089b4fa3432b9ebd0d07b267cf4c7b0c618af614418080ed5e",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "paczek-long",
+   "brand": null,
+   "name": {
+    "en": "Paczek long"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1543,
+    0.0622,
+    0.0464
+   ],
+   "file": "produce/paczek-long.glb",
+   "render": "renders/paczek-long.jpg",
+   "triangles": 960,
+   "bytes": 45964,
+   "sha256": "33f8b7b071ca9a8e6a63201f2192a1c19c8988b8a1cb9753652d0eb2bcd0aa5c",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "paczek",
+   "brand": null,
+   "name": {
+    "en": "Paczek"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.0907,
+    0.089,
+    0.0526
+   ],
+   "file": "produce/paczek.glb",
+   "render": "renders/paczek.jpg",
+   "triangles": 900,
+   "bytes": 51960,
+   "sha256": "e71033f6492e00d316effe79088c58887da7bc12667e2b2f028dbcf821642cac",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "parsley-root",
+   "brand": null,
+   "name": {
+    "en": "Parsley root"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2397,
+    0.0918,
+    0.0272
+   ],
+   "file": "produce/parsley-root.glb",
+   "render": "renders/parsley-root.jpg",
+   "triangles": 1116,
+   "bytes": 56464,
+   "sha256": "d4f296eb2413190665612a8f81ac7236c9d24ed9dc71923606b0f064160c8416",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "pineapple",
+   "brand": null,
+   "name": {
+    "en": "Pineapple"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2277,
+    0.2291,
+    0.2838
+   ],
+   "file": "produce/pineapple.glb",
+   "render": "renders/pineapple.jpg",
+   "triangles": 2720,
+   "bytes": 116656,
+   "sha256": "b3cbaa301aac49c36b760b4a9697886b476f7b31d0089da2ff5271b63ec5e034",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "plums",
+   "brand": null,
+   "name": {
+    "en": "Plums"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.143,
+    0.0983,
+    0.0604
+   ],
+   "file": "produce/plums.glb",
+   "render": "renders/plums.jpg",
+   "triangles": 2700,
+   "bytes": 91820,
+   "sha256": "67da77cb00cb4bd7b1b480ceac34a88f7ab3a96f57d0611729587da3d7f35d2b",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "pomegranate",
+   "brand": null,
+   "name": {
+    "en": "Pomegranate"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.0877,
+    0.0857,
+    0.1012
+   ],
+   "file": "produce/pomegranate.glb",
+   "render": "renders/pomegranate.jpg",
+   "triangles": 924,
+   "bytes": 42644,
+   "sha256": "f7a1e8a50f02ecdee2cfaf0f36c12b6e5e366ea5e9dc469e6a33ec9968eacad4",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "pomelo",
+   "brand": null,
+   "name": {
+    "en": "Pomelo"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1513,
+    0.1492,
+    0.1678
+   ],
+   "file": "produce/pomelo.glb",
+   "render": "renders/pomelo.jpg",
+   "triangles": 884,
+   "bytes": 59792,
+   "sha256": "41a0f5d8e011eb3d76fb622edd7ee8f1b70dccb6a2bf7089077a04c408c35273",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "potatoes-net",
+   "brand": null,
+   "name": {
+    "en": "Potatoes net"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2373,
+    0.1275,
+    0.0902
+   ],
+   "file": "produce/potatoes-net.glb",
+   "render": "renders/potatoes-net.jpg",
+   "triangles": 3272,
+   "bytes": 159720,
+   "sha256": "286868adbcd8eac96c83095bfdc7edf4d3412ca610c7ec7fbfa1dacd959951fe",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "pumpkin",
+   "brand": null,
+   "name": {
+    "en": "Pumpkin"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2636,
+    0.264,
+    0.1984
+   ],
+   "file": "produce/pumpkin.glb",
+   "render": "renders/pumpkin.jpg",
+   "triangles": 1178,
+   "bytes": 59384,
+   "sha256": "d544e34615e2073e14819ee76d64c90f7c59cb74dd837b3a9f9404447458cd08",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "radishes",
+   "brand": null,
+   "name": {
+    "en": "Radishes"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2736,
+    0.1418,
+    0.0412
+   ],
+   "file": "produce/radishes.glb",
+   "render": "renders/radishes.jpg",
+   "triangles": 2718,
+   "bytes": 117936,
+   "sha256": "511f067000d2fcd776f523419f3f015f25ae1b0a3f2e9b63b94451303358e502",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "raspberries",
+   "brand": null,
+   "name": {
+    "en": "Raspberries"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.158,
+    0.108,
+    0.0575
+   ],
+   "file": "produce/raspberries.glb",
+   "render": "renders/raspberries.jpg",
+   "triangles": 2764,
+   "bytes": 133616,
+   "sha256": "4380ee3dd4aef42ab94f2aec80dea380e54fff59733f68a2eeb5084b73277376",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "roll-long",
+   "brand": null,
+   "name": {
+    "en": "Roll long"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.17,
+    0.07,
+    0.0515
+   ],
+   "file": "produce/roll-long.glb",
+   "render": "renders/roll-long.jpg",
+   "triangles": 1224,
+   "bytes": 49156,
+   "sha256": "4668d1947b00224fb65ef00c2a605aa6bec5217614612996e5c34f30166d0fee",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "roll-pumpkin",
+   "brand": null,
+   "name": {
+    "en": "Roll pumpkin"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.11,
+    0.09,
+    0.0551
+   ],
+   "file": "produce/roll-pumpkin.glb",
+   "render": "renders/roll-pumpkin.jpg",
+   "triangles": 1548,
+   "bytes": 62036,
+   "sha256": "369a714f53607a9dcb576c9e5645f0f8f2d842908f451f939cd9922366b5bb9e",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "roll-rye",
+   "brand": null,
+   "name": {
+    "en": "Roll rye"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1,
+    0.09,
+    0.0522
+   ],
+   "file": "produce/roll-rye.glb",
+   "render": "renders/roll-rye.jpg",
+   "triangles": 1224,
+   "bytes": 74980,
+   "sha256": "be8423d3f9afed1f6eaf55a20b22312593cf624de6ca1596c6594f2118d94e0f",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "roll-xl",
+   "brand": null,
+   "name": {
+    "en": "Roll xl"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.14,
+    0.1,
+    0.0647
+   ],
+   "file": "produce/roll-xl.glb",
+   "render": "renders/roll-xl.jpg",
+   "triangles": 1224,
+   "bytes": 48664,
+   "sha256": "72f024cb0b75f770d20576587871c2d7f050ef55f9b00ea92dedbf3cee3beb93",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "roll",
+   "brand": null,
+   "name": {
+    "en": "Roll"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.115,
+    0.085,
+    0.0543
+   ],
+   "file": "produce/roll.glb",
+   "render": "renders/roll.jpg",
+   "triangles": 1224,
+   "bytes": 47332,
+   "sha256": "6c0a288777e0807518c505a710f585462ddeade17c62927641cbe476bdfcdea7",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "romaine",
+   "brand": null,
+   "name": {
+    "en": "Romaine"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1647,
+    0.1545,
+    0.0689
+   ],
+   "file": "produce/romaine.glb",
+   "render": "renders/romaine.jpg",
+   "triangles": 2016,
+   "bytes": 89956,
+   "sha256": "e3542beac65ba1fa34bb91a04ed390822dc845f3ae5474b9661b5fd8e352e03b",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "rye-seeded",
+   "brand": null,
+   "name": {
+    "en": "Rye seeded"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.241,
+    0.1305,
+    0.0971
+   ],
+   "file": "produce/rye-seeded.glb",
+   "render": "renders/rye-seeded.jpg",
+   "triangles": 1848,
+   "bytes": 74540,
+   "sha256": "c26f20875c19a928c2162f44782a23f70b53143a7aa149a64f4c62d9e43c925c",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "rye-tin",
+   "brand": null,
+   "name": {
+    "en": "Rye tin"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2505,
+    0.1102,
+    0.1023
+   ],
+   "file": "produce/rye-tin.glb",
+   "render": "renders/rye-tin.jpg",
+   "triangles": 1848,
+   "bytes": 61392,
+   "sha256": "df912598c10c62a6c9a5cb6044afca5002c8278fd060293fe982e97760627704",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "salad-kale",
+   "brand": null,
+   "name": {
+    "en": "Salad kale"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.18,
+    0.075,
+    0.24
+   ],
+   "file": "produce/salad-kale.glb",
+   "render": "renders/salad-kale.jpg",
+   "triangles": 672,
+   "bytes": 47356,
+   "sha256": "1136cf7ae2ea2a65e7d4e77ec63a94935ad73a998275b59b6f6a56b477d08e50",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "salad-lambs",
+   "brand": null,
+   "name": {
+    "en": "Salad lambs"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.18,
+    0.075,
+    0.24
+   ],
+   "file": "produce/salad-lambs.glb",
+   "render": "renders/salad-lambs.jpg",
+   "triangles": 672,
+   "bytes": 54432,
+   "sha256": "6290556e5bb6c22a5ed8e0f839d2604e1153de3ab7d697344fb87fcbbaef480f",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "salad-mix",
+   "brand": null,
+   "name": {
+    "en": "Salad mix"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.18,
+    0.075,
+    0.24
+   ],
+   "file": "produce/salad-mix.glb",
+   "render": "renders/salad-mix.jpg",
+   "triangles": 672,
+   "bytes": 60548,
+   "sha256": "f810a7723efc6705c3cf7fd2acbde826447f76e95b3cd9fcd4bbad21036bae0e",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "salad-rocket",
+   "brand": null,
+   "name": {
+    "en": "Salad rocket"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.18,
+    0.075,
+    0.24
+   ],
+   "file": "produce/salad-rocket.glb",
+   "render": "renders/salad-rocket.jpg",
+   "triangles": 672,
+   "bytes": 59464,
+   "sha256": "b48f023a77f56259b8665737385a79cae1035ba8d6a9d4be11a8bd4ad1fdb315",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "salad-spinach",
+   "brand": null,
+   "name": {
+    "en": "Salad spinach"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.18,
+    0.075,
+    0.24
+   ],
+   "file": "produce/salad-spinach.glb",
+   "render": "renders/salad-spinach.jpg",
+   "triangles": 672,
+   "bytes": 48548,
+   "sha256": "085ec662f1cd5495b1de6b3a1ef8dfbee1841ba77adf204b1a3f25801371c82f",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "soup-greens",
+   "brand": null,
+   "name": {
+    "en": "Soup greens"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.3054,
+    0.1544,
+    0.0625
+   ],
+   "file": "produce/soup-greens.glb",
+   "render": "renders/soup-greens.jpg",
+   "triangles": 1928,
+   "bytes": 84656,
+   "sha256": "c32c18566564f97633b9233907e1e4a5a10c8fc9852c877bd8869b43e8945699",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "spring-onions",
+   "brand": null,
+   "name": {
+    "en": "Spring onions"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.3424,
+    0.0424,
+    0.0286
+   ],
+   "file": "produce/spring-onions.glb",
+   "render": "renders/spring-onions.jpg",
+   "triangles": 2592,
+   "bytes": 107524,
+   "sha256": "8dbcf457d7be6b90fc38ad1822a0ee5e7ffb0d37536cc60736a6f69cf057c919",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "sprouts",
+   "brand": null,
+   "name": {
+    "en": "Sprouts"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.168,
+    0.118,
+    0.055
+   ],
+   "file": "produce/sprouts.glb",
+   "render": "renders/sprouts.jpg",
+   "triangles": 388,
+   "bytes": 51308,
+   "sha256": "3023152592ef138db4a12be0e680f4683ad58baddc87214be00d9bff229973a0",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "sweet-bun-cheese",
+   "brand": null,
+   "name": {
+    "en": "Sweet bun cheese"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1103,
+    0.107,
+    0.0414
+   ],
+   "file": "produce/sweet-bun-cheese.glb",
+   "render": "renders/sweet-bun-cheese.jpg",
+   "triangles": 1360,
+   "bytes": 58072,
+   "sha256": "cc639a9a60d656ae4d955707ffabd0d5a342a297032b7e7e035face896fd7fef",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "sweet-bun-poppy",
+   "brand": null,
+   "name": {
+    "en": "Sweet bun poppy"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1103,
+    0.107,
+    0.0414
+   ],
+   "file": "produce/sweet-bun-poppy.glb",
+   "render": "renders/sweet-bun-poppy.jpg",
+   "triangles": 1360,
+   "bytes": 62520,
+   "sha256": "207b01a019f097a500a3edb467e1b41cd8831a2a7fc7a5879847821d9ae128c0",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "sweet-bun-strawberry",
+   "brand": null,
+   "name": {
+    "en": "Sweet bun strawberry"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1103,
+    0.107,
+    0.0414
+   ],
+   "file": "produce/sweet-bun-strawberry.glb",
+   "render": "renders/sweet-bun-strawberry.jpg",
+   "triangles": 1360,
+   "bytes": 63160,
+   "sha256": "591c7f6c0dfcd19066d5a6d85062767ea0164cbb4956f3a654783aa45580bb42",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "sweet-potatoes",
+   "brand": null,
+   "name": {
+    "en": "Sweet potatoes"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2082,
+    0.1338,
+    0.0704
+   ],
+   "file": "produce/sweet-potatoes.glb",
+   "render": "renders/sweet-potatoes.jpg",
+   "triangles": 768,
+   "bytes": 38472,
+   "sha256": "02112f5bfa74d94167c1e230e1cf70fd8a645556719900afbf5c8dd5b4f04852",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "tomatoes-cherry-vine",
+   "brand": null,
+   "name": {
+    "en": "Tomatoes cherry vine"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2008,
+    0.0725,
+    0.0624
+   ],
+   "file": "produce/tomatoes-cherry-vine.glb",
+   "render": "renders/tomatoes-cherry-vine.jpg",
+   "triangles": 3108,
+   "bytes": 110904,
+   "sha256": "730f7704f8d44af85da141ccfd8d5a361af9c64ee80ab83f9ec6daacba7371fa",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "tomatoes-raspberry",
+   "brand": null,
+   "name": {
+    "en": "Tomatoes raspberry"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.182,
+    0.178,
+    0.0708
+   ],
+   "file": "produce/tomatoes-raspberry.glb",
+   "render": "renders/tomatoes-raspberry.jpg",
+   "triangles": 3576,
+   "bytes": 121236,
+   "sha256": "3faebec1a75181ebe8421241452751673a805d2e047a0486c111312acba4704b",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "tomatoes-vine",
+   "brand": null,
+   "name": {
+    "en": "Tomatoes vine"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2876,
+    0.1229,
+    0.0706
+   ],
+   "file": "produce/tomatoes-vine.glb",
+   "render": "renders/tomatoes-vine.jpg",
+   "triangles": 3066,
+   "bytes": 98984,
+   "sha256": "c9487261d1d006bf486bad3711bd3396c34af6eec34d80be8fb47bf4ea54bb12",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "turmeric",
+   "brand": null,
+   "name": {
+    "en": "Turmeric"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.1172,
+    0.0819,
+    0.0213
+   ],
+   "file": "produce/turmeric.glb",
+   "render": "renders/turmeric.jpg",
+   "triangles": 1100,
+   "bytes": 53912,
+   "sha256": "5d4603e1866e8cca3d9b471270ed217e5d6314f5441660bc18aefeb37c340c73",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  },
+  {
+   "id": "watermelon",
+   "brand": null,
+   "name": {
+    "en": "Watermelon"
+   },
+   "size": "",
+   "kind": "produce",
+   "dims": [
+    0.2557,
+    0.2291,
+    0.2331
+   ],
+   "file": "produce/watermelon.glb",
+   "render": "renders/watermelon.jpg",
+   "triangles": 1020,
+   "bytes": 69964,
+   "sha256": "95bf2e7ea10f7ef8f5ebf4d3fe256af64f9161260841e129da9ad5fd00d7a7c4",
+   "source": {
+    "picture": null,
+    "made_by": "modelled and painted in code (no photos)"
+   },
+   "age_18": false
+  }
+ ]
+}

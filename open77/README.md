@@ -156,4 +156,4 @@ example GLBs and the dev scripts. Nothing needs the game or the network.
 
 The code is MIT. The example models in `world/example/` are CC0. `world/ncwe-headless/` is
 **GPL-3.0**, because it builds against NCWE-CE. It is a separate program and is never linked into the
-resource. See [THIRD_PARTY.md](THIRD_PARTY.md).
+resource. See [../THIRD_PARTY.md](../THIRD_PARTY.md).

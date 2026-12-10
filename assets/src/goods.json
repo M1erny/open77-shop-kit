@@ -1,0 +1,555 @@
+{
+ "note": "The kit's example goods: plain generic packs, labels drawn by models/tools/make_label.py, models built by models/tools/make_pack.py. Run ../build.sh to rebuild. CC0.",
+ "products": [
+  {
+   "id": "cola-033",
+   "kind": "can",
+   "size_mm": "66x66x115",
+   "name": {
+    "en": "Cola",
+    "pl": "Cola"
+   },
+   "size": "0.33 l",
+   "picture": "labels/cola-033.png",
+   "label": {
+    "title": "Cola",
+    "sub": "classic",
+    "bg": "#5a2a1e",
+    "fg": "#f6e7c8",
+    "accent": "#d9a441",
+    "pattern": "band",
+    "amount": "0.33 l"
+   },
+   "tags": [
+    "drink",
+    "soda"
+   ]
+  },
+  {
+   "id": "lemon-soda-033",
+   "kind": "can",
+   "size_mm": "66x66x115",
+   "name": {
+    "en": "Lemon soda",
+    "pl": "Lemoniada gazowana"
+   },
+   "size": "0.33 l",
+   "picture": "labels/lemon-soda-033.png",
+   "label": {
+    "title": "Lemon Soda",
+    "sub": "sparkling",
+    "bg": "#f2e14c",
+    "fg": "#2f5d1e",
+    "accent": "#8cc63f",
+    "pattern": "bubbles",
+    "amount": "0.33 l"
+   },
+   "tags": [
+    "drink",
+    "soda"
+   ]
+  },
+  {
+   "id": "energy-05",
+   "kind": "can",
+   "size_mm": "66x66x168",
+   "name": {
+    "en": "Energy drink",
+    "pl": "Napój energetyczny"
+   },
+   "size": "0.5 l",
+   "picture": "labels/energy-05.png",
+   "label": {
+    "title": "Energy",
+    "sub": "drink · citrus",
+    "bg": "#11a39a",
+    "fg": "#ffffff",
+    "accent": "#ff5d8f",
+    "pattern": "stripes",
+    "amount": "0.5 l"
+   },
+   "tags": [
+    "drink",
+    "energy"
+   ]
+  },
+  {
+   "id": "iced-tea-05",
+   "kind": "bottle",
+   "size_mm": "65x65x210",
+   "name": {
+    "en": "Iced tea peach",
+    "pl": "Herbata mrożona brzoskwinia"
+   },
+   "size": "0.5 l",
+   "picture": "labels/iced-tea-05.png",
+   "label": {
+    "title": "Iced Tea",
+    "sub": "peach",
+    "bg": "#f3efe2",
+    "fg": "#6b3d14",
+    "accent": "#7fb069",
+    "liquid": "#b5651d",
+    "pattern": "band",
+    "amount": "0.5 l"
+   },
+   "tags": [
+    "drink",
+    "tea"
+   ]
+  },
+  {
+   "id": "water-05",
+   "kind": "bottle",
+   "size_mm": "65x65x205",
+   "name": {
+    "en": "Still water",
+    "pl": "Woda niegazowana"
+   },
+   "size": "0.5 l",
+   "picture": "labels/water-05.png",
+   "label": {
+    "title": "Water",
+    "sub": "still",
+    "bg": "#2f7fc1",
+    "fg": "#ffffff",
+    "accent": "#9fd3f5",
+    "liquid": "#d6ecf8",
+    "pattern": "wave",
+    "amount": "0.5 l"
+   },
+   "tags": [
+    "drink",
+    "water"
+   ]
+  },
+  {
+   "id": "sparkling-water-15",
+   "kind": "bottle",
+   "size_mm": "90x90x315",
+   "name": {
+    "en": "Sparkling water",
+    "pl": "Woda gazowana"
+   },
+   "size": "1.5 l",
+   "picture": "labels/sparkling-water-15.png",
+   "label": {
+    "title": "Water",
+    "sub": "sparkling",
+    "bg": "#1f9e89",
+    "fg": "#ffffff",
+    "accent": "#b6efe1",
+    "liquid": "#d9f1ea",
+    "pattern": "bubbles",
+    "amount": "1.5 l"
+   },
+   "tags": [
+    "drink",
+    "water"
+   ]
+  },
+  {
+   "id": "apple-juice-025",
+   "kind": "bottle",
+   "size_mm": "58x58x190",
+   "name": {
+    "en": "Apple juice",
+    "pl": "Sok jabłkowy"
+   },
+   "size": "0.25 l",
+   "picture": "labels/apple-juice-025.png",
+   "label": {
+    "title": "Apple Juice",
+    "sub": "cloudy",
+    "bg": "#fff6e0",
+    "fg": "#3b7d23",
+    "accent": "#d9412b",
+    "liquid": "#e0a526",
+    "pattern": "dots",
+    "amount": "0.25 l"
+   },
+   "tags": [
+    "drink",
+    "juice"
+   ],
+   "options": {
+    "material": "glass"
+   }
+  },
+  {
+   "id": "milk-1l",
+   "kind": "carton",
+   "size_mm": "72x72x245",
+   "name": {
+    "en": "Milk 2%",
+    "pl": "Mleko 2%"
+   },
+   "size": "1 l",
+   "picture": "labels/milk-1l.png",
+   "label": {
+    "title": "Milk",
+    "sub": "2% fat",
+    "bg": "#ffffff",
+    "fg": "#1f4e9a",
+    "accent": "#8fbbe8",
+    "pattern": "wave",
+    "amount": "1 l"
+   },
+   "tags": [
+    "dairy"
+   ]
+  },
+  {
+   "id": "orange-juice-1l",
+   "kind": "carton",
+   "size_mm": "72x72x245",
+   "name": {
+    "en": "Orange juice",
+    "pl": "Sok pomarańczowy"
+   },
+   "size": "1 l",
+   "picture": "labels/orange-juice-1l.png",
+   "label": {
+    "title": "Orange Juice",
+    "sub": "no bits",
+    "bg": "#ff9f1c",
+    "fg": "#ffffff",
+    "accent": "#ffd166",
+    "pattern": "rays",
+    "amount": "1 l"
+   },
+   "tags": [
+    "drink",
+    "juice"
+   ]
+  },
+  {
+   "id": "crisps-paprika",
+   "kind": "bag",
+   "size_mm": "190x60x270",
+   "name": {
+    "en": "Crisps paprika",
+    "pl": "Chipsy paprykowe"
+   },
+   "size": "140 g",
+   "picture": "labels/crisps-paprika.png",
+   "label": {
+    "title": "Crisps",
+    "sub": "paprika",
+    "bg": "#c8341e",
+    "fg": "#fff3d6",
+    "accent": "#f6c453",
+    "pattern": "chips",
+    "amount": "140 g"
+   },
+   "tags": [
+    "snack",
+    "crisps"
+   ]
+  },
+  {
+   "id": "crisps-salted",
+   "kind": "bag",
+   "size_mm": "190x60x270",
+   "name": {
+    "en": "Crisps lightly salted",
+    "pl": "Chipsy solone"
+   },
+   "size": "140 g",
+   "picture": "labels/crisps-salted.png",
+   "label": {
+    "title": "Crisps",
+    "sub": "lightly salted",
+    "bg": "#2e6fd8",
+    "fg": "#ffffff",
+    "accent": "#f7d154",
+    "pattern": "chips",
+    "amount": "140 g"
+   },
+   "tags": [
+    "snack",
+    "crisps"
+   ]
+  },
+  {
+   "id": "crisps-tube-original",
+   "kind": "tube",
+   "size_mm": "75x75x235",
+   "name": {
+    "en": "Stacked crisps original",
+    "pl": "Chipsy w tubie"
+   },
+   "size": "165 g",
+   "picture": "labels/crisps-tube-original.png",
+   "label": {
+    "title": "Stack Crisps",
+    "sub": "original",
+    "bg": "#6a3d9a",
+    "fg": "#ffffff",
+    "accent": "#f2d16b",
+    "pattern": "chips",
+    "amount": "165 g"
+   },
+   "tags": [
+    "snack",
+    "crisps"
+   ]
+  },
+  {
+   "id": "choco-bar-50",
+   "kind": "bar",
+   "size_mm": "130x40x18",
+   "name": {
+    "en": "Chocolate bar caramel",
+    "pl": "Baton czekoladowy z karmelem"
+   },
+   "size": "50 g",
+   "picture": "labels/choco-bar-50.png",
+   "label": {
+    "title": "Choco Bar",
+    "sub": "caramel & nuts",
+    "amount": "50 g",
+    "bg": "#4a2c1f",
+    "fg": "#f5d9a8",
+    "accent": "#b23a2e",
+    "pattern": "band"
+   },
+   "tags": [
+    "sweets",
+    "bar"
+   ]
+  },
+  {
+   "id": "wafer-40",
+   "kind": "bar",
+   "size_mm": "150x45x20",
+   "name": {
+    "en": "Hazelnut wafer",
+    "pl": "Wafel orzechowy"
+   },
+   "size": "40 g",
+   "picture": "labels/wafer-40.png",
+   "label": {
+    "title": "Wafer",
+    "sub": "hazelnut",
+    "amount": "40 g",
+    "bg": "#e8f1f2",
+    "fg": "#8a4f2a",
+    "accent": "#c98b55",
+    "pattern": "stripes"
+   },
+   "tags": [
+    "sweets",
+    "bar"
+   ]
+  },
+  {
+   "id": "mints-roll",
+   "kind": "roll",
+   "size_mm": "75x18x18",
+   "name": {
+    "en": "Mints extra fresh",
+    "pl": "Miętówki"
+   },
+   "size": "38 g",
+   "picture": "labels/mints-roll.png",
+   "label": {
+    "title": "Mints",
+    "sub": "extra fresh",
+    "bg": "#1aa3a3",
+    "fg": "#ffffff",
+    "accent": "#bdf0f0",
+    "pattern": "stripes",
+    "amount": "38 g"
+   },
+   "tags": [
+    "sweets"
+   ]
+  },
+  {
+   "id": "lolly-strawberry",
+   "kind": "lollipop",
+   "size_mm": "32x32x110",
+   "name": {
+    "en": "Strawberry lollipop",
+    "pl": "Lizak truskawkowy"
+   },
+   "size": "12 g",
+   "picture": "labels/lolly-strawberry.png",
+   "label": {
+    "title": "Lolly",
+    "bg": "#ff4d6d",
+    "fg": "#ffffff",
+    "accent": "#ffd6e0",
+    "pattern": "swirl",
+    "amount": "12 g"
+   },
+   "tags": [
+    "sweets"
+   ]
+  },
+  {
+   "id": "fruit-gums",
+   "kind": "pouch",
+   "size_mm": "140x40x200",
+   "name": {
+    "en": "Fruit gums",
+    "pl": "Żelki owocowe"
+   },
+   "size": "100 g",
+   "picture": "labels/fruit-gums.png",
+   "label": {
+    "title": "Fruit Gums",
+    "sub": "mixed fruit",
+    "bg": "#ffbe0b",
+    "fg": "#9d0208",
+    "accent": "#fb5607",
+    "pattern": "dots",
+    "amount": "100 g"
+   },
+   "tags": [
+    "sweets"
+   ]
+  },
+  {
+   "id": "nut-mix",
+   "kind": "pouch",
+   "size_mm": "130x45x190",
+   "name": {
+    "en": "Nut mix roasted",
+    "pl": "Mieszanka orzechów"
+   },
+   "size": "100 g",
+   "picture": "labels/nut-mix.png",
+   "label": {
+    "title": "Nut Mix",
+    "sub": "roasted & salted",
+    "bg": "#6b4f3a",
+    "fg": "#fdf0d5",
+    "accent": "#c89f6b",
+    "pattern": "dots",
+    "amount": "100 g"
+   },
+   "tags": [
+    "snack",
+    "nuts"
+   ]
+  },
+  {
+   "id": "butter-biscuits",
+   "kind": "box",
+   "size_mm": "190x50x120",
+   "name": {
+    "en": "Butter biscuits",
+    "pl": "Herbatniki maślane"
+   },
+   "size": "200 g",
+   "picture": "labels/butter-biscuits.png",
+   "label": {
+    "title": "Butter Biscuits",
+    "sub": "baked daily",
+    "bg": "#1d3557",
+    "fg": "#f1faee",
+    "accent": "#e9c46a",
+    "pattern": "band",
+    "amount": "200 g"
+   },
+   "tags": [
+    "sweets",
+    "biscuits"
+   ]
+  },
+  {
+   "id": "corn-flakes",
+   "kind": "box",
+   "size_mm": "195x70x290",
+   "name": {
+    "en": "Corn flakes",
+    "pl": "Płatki kukurydziane"
+   },
+   "size": "500 g",
+   "picture": "labels/corn-flakes.png",
+   "label": {
+    "title": "Corn Flakes",
+    "sub": "crispy",
+    "bg": "#f4a261",
+    "fg": "#264653",
+    "accent": "#e76f51",
+    "pattern": "rays",
+    "amount": "500 g"
+   },
+   "tags": [
+    "breakfast"
+   ]
+  },
+  {
+   "id": "green-tea",
+   "kind": "box",
+   "size_mm": "135x65x75",
+   "name": {
+    "en": "Green tea, 20 bags",
+    "pl": "Herbata zielona, 20 torebek"
+   },
+   "size": "20 x 1.5 g",
+   "picture": "labels/green-tea.png",
+   "label": {
+    "title": "Green Tea",
+    "sub": "20 bags",
+    "bg": "#2a9d8f",
+    "fg": "#ffffff",
+    "accent": "#e9f5db",
+    "pattern": "dots",
+    "amount": "20 x 1.5 g"
+   },
+   "tags": [
+    "tea"
+   ]
+  },
+  {
+   "id": "yogurt-strawberry",
+   "kind": "tub",
+   "size_mm": "75x75x80",
+   "name": {
+    "en": "Strawberry yogurt",
+    "pl": "Jogurt truskawkowy"
+   },
+   "size": "150 g",
+   "picture": "labels/yogurt-strawberry.png",
+   "label": {
+    "title": "Yogurt",
+    "sub": "strawberry",
+    "bg": "#fefae0",
+    "fg": "#bc4749",
+    "accent": "#f28482",
+    "pattern": "dots",
+    "amount": "150 g"
+   },
+   "tags": [
+    "dairy"
+   ]
+  },
+  {
+   "id": "noodle-cup",
+   "kind": "tub",
+   "size_mm": "95x95x105",
+   "name": {
+    "en": "Instant noodles chicken",
+    "pl": "Zupka w kubku kurczak"
+   },
+   "size": "65 g",
+   "picture": "labels/noodle-cup.png",
+   "label": {
+    "title": "Noodles",
+    "sub": "chicken flavour",
+    "bg": "#e63946",
+    "fg": "#ffffff",
+    "accent": "#ffb703",
+    "pattern": "wave",
+    "amount": "65 g"
+   },
+   "tags": [
+    "meal"
+   ]
+  }
+ ]
+}

@@ -3,7 +3,7 @@
 set -euo pipefail
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 kit="$(cd "$here/.." && pwd)"
-tmp="$(mktemp -d "${TMPDIR:-$kit/../../kit-tmp}/open77-tools.XXXXXX" 2>/dev/null || mktemp -d)"
+tmp="$(mktemp -d "${TMPDIR:-/tmp}/open77-tools.XXXXXX")"
 trap 'rm -rf "$tmp"' EXIT
 T="$kit/world/tools"
 G="$kit/world/example/glb"
