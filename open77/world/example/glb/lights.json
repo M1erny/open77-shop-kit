@@ -1,0 +1,197 @@
+{
+ "units": "metres, store-local (content/store.json frame)",
+ "note": "for ncwe-headless --lights: spot / point / area (area becomes a point); power in Cycles watts",
+ "lights": [
+  {
+   "name": "L_Panel_00",
+   "type": "area",
+   "position": [
+    -1.0,
+    1.5,
+    2.95
+   ],
+   "rotation_deg": [
+    0,
+    0,
+    0
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "power_w": 60.0,
+   "size": [
+    1.4,
+    0.3
+   ],
+   "kelvin": 4000
+  },
+  {
+   "name": "L_Panel_01",
+   "type": "area",
+   "position": [
+    1.0,
+    1.5,
+    2.95
+   ],
+   "rotation_deg": [
+    0,
+    0,
+    0
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "power_w": 60.0,
+   "size": [
+    1.4,
+    0.3
+   ],
+   "kelvin": 4000
+  },
+  {
+   "name": "L_Panel_10",
+   "type": "area",
+   "position": [
+    -1.0,
+    3.5,
+    2.95
+   ],
+   "rotation_deg": [
+    0,
+    0,
+    0
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "power_w": 60.0,
+   "size": [
+    1.4,
+    0.3
+   ],
+   "kelvin": 4000
+  },
+  {
+   "name": "L_Panel_11",
+   "type": "area",
+   "position": [
+    1.0,
+    3.5,
+    2.95
+   ],
+   "rotation_deg": [
+    0,
+    0,
+    0
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "power_w": 60.0,
+   "size": [
+    1.4,
+    0.3
+   ],
+   "kelvin": 4000
+  },
+  {
+   "name": "L_Panel_20",
+   "type": "area",
+   "position": [
+    -1.0,
+    5.0,
+    2.95
+   ],
+   "rotation_deg": [
+    0,
+    0,
+    0
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "power_w": 60.0,
+   "size": [
+    1.4,
+    0.3
+   ],
+   "kelvin": 4000
+  },
+  {
+   "name": "L_Panel_21",
+   "type": "area",
+   "position": [
+    1.0,
+    5.0,
+    2.95
+   ],
+   "rotation_deg": [
+    0,
+    0,
+    0
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "power_w": 60.0,
+   "size": [
+    1.4,
+    0.3
+   ],
+   "kelvin": 4000
+  },
+  {
+   "name": "L_Fridge",
+   "type": "point",
+   "position": [
+    -0.5,
+    5.5,
+    1.9
+   ],
+   "rotation_deg": [
+    0,
+    0,
+    0
+   ],
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "power_w": 30.0,
+   "kelvin": 6500
+  },
+  {
+   "name": "L_Sign",
+   "type": "point",
+   "position": [
+    0,
+    -0.8,
+    3.0
+   ],
+   "rotation_deg": [
+    0,
+    0,
+    0
+   ],
+   "color": [
+    0.1,
+    0.85,
+    0.95
+   ],
+   "power_w": 40.0
+  }
+ ]
+}

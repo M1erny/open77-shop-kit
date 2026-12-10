@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "corner24",
+  "name": { "en": "Corner 24" },
+  "frame": "Store frame, metres: +X right when you stand on the street facing the shop, +Y into the shop, +Z up. Origin on the floor, in the middle of the door, on the shop-window line. Where this frame stands in Night City is the server's config (store.origin, store.yaw), not this file.",
+  "footprint": { "min": [-3.0, 0.0, 0.0], "max": [3.0, 6.0, 3.0] },
+  "tills": [
+    { "id": "till", "at": [-2.3, 1.7, 1.1], "radius": 1.7, "name": { "en": "Till" } }
+  ],
+  "entrance": { "at": [0.0, -0.8, 0.0] },
+  "blip": { "at": [0.0, -1.0, 0.0], "sprite": "food", "title": { "en": "Corner 24" }, "description": { "en": "Snacks, drinks and everyday things" } },
+  "pedestrians": [
+    { "id": "shell", "at": [0.0, 3.0, 1.0], "radius": 5.5, "height": 5.0 }
+  ]
+}

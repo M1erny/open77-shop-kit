@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Headless NCWE export (no window, no renderer). GPL-3.0, like NCWE-CE it builds against.
+       NcweRoot: an NCWE-CE checkout; build.sh clones one next to this file (ncwe-ce/). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ncwe-headless</AssemblyName>
+    <NcweRoot Condition="'$(NcweRoot)' == ''">$(MSBuildThisFileDirectory)ncwe-ce</NcweRoot>
+    <DefaultItemExcludes>$(DefaultItemExcludes);ncwe-ce/**;out/**</DefaultItemExcludes>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(NcweRoot)/src/NCWE.Core/NCWE.Core.csproj" />
+    <ProjectReference Include="$(NcweRoot)/src/NCWE.Formats/NCWE.Formats.csproj" />
+    <ProjectReference Include="$(NcweRoot)/src/NCWE.Export/NCWE.Export.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- WolvenKit's Linux Kraken (NCWE.Formats excludes the package's content files). -->
+    <None Include="$(NuGetPackageRoot)wolvenkit.core/9.0.1/content/libkraken.so" CopyToOutputDirectory="PreserveNewest" Link="libkraken.so" />
+  </ItemGroup>
+</Project>

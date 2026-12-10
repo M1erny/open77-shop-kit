@@ -1,0 +1,11 @@
+# build output and local state, never committed
+world/ncwe-headless/ncwe-ce/
+world/ncwe-headless/out/
+world/ncwe-headless/obj/
+world/ncwe-headless/bin/
+build-world/
+store.env
+stack.env
+*.log
+__pycache__/
+resources/shop/data/

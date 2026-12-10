@@ -1,0 +1,18 @@
+html, body { margin: 0; height: 100%; background: transparent; font-family: "Rajdhani", "Segoe UI", sans-serif; color: #f2f5f7; }
+.hidden { display: none !important; }
+#app { position: absolute; right: 6vw; top: 12vh; width: 560px; max-height: 76vh; overflow: auto;
+  background: rgba(11, 15, 20, 0.92); border: 1px solid #22d8e2; box-shadow: 0 0 24px rgba(34, 216, 226, 0.25); padding: 20px 24px; }
+h1 { margin: 0 0 4px; font-size: 28px; letter-spacing: 0.06em; color: #22d8e2; text-transform: uppercase; }
+.sub { color: #9fb3bf; margin-bottom: 14px; }
+table { width: 100%; border-collapse: collapse; font-size: 18px; }
+td { padding: 6px 4px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+td.qty, td.sum { text-align: right; white-space: nowrap; }
+.age { color: #ffd23f; font-weight: 700; margin-left: 6px; }
+button { font: inherit; font-size: 16px; color: #0b0f14; background: #22d8e2; border: 0; padding: 6px 12px; cursor: pointer; }
+button.ghost { background: transparent; color: #22d8e2; border: 1px solid #22d8e2; }
+button:disabled { opacity: 0.5; cursor: default; }
+.total { display: flex; justify-content: space-between; font-size: 22px; margin: 14px 0; }
+.row { display: flex; gap: 10px; align-items: center; justify-content: flex-end; }
+.msg { min-height: 22px; margin-top: 10px; color: #ffd23f; }
+.msg.ok { color: #3ddc84; }
+label.age18 { margin-right: auto; color: #ffd23f; }

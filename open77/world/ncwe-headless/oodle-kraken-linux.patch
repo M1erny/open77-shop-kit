@@ -1,0 +1,18 @@
+diff --git i/src/NCWE.Formats/OodleBootstrap.cs w/src/NCWE.Formats/OodleBootstrap.cs
+index c23b720..f372231 100644
+--- i/src/NCWE.Formats/OodleBootstrap.cs
++++ w/src/NCWE.Formats/OodleBootstrap.cs
+@@ -10,6 +10,13 @@ public static class OodleBootstrap
+     public static string? LoadedPath { get; private set; }
+     public static void LoadFromGame(string gameDirectory)
+     {
++        // Linux/macOS: the game's Oodle DLL is a Windows PE. WolvenKit falls back to its bundled
++        // Kraken library (libkraken.so / .dylib, next to the app), which decompresses and compresses.
++        if (!OperatingSystem.IsWindows())
++        {
++            lock (Gate) { CompressionSettings.Get().UseOodle = false; LoadedPath = "kraken"; }
++            return;
++        }
+         var path = Path.GetFullPath(Path.Combine(gameDirectory, "bin", "x64", "oo2ext_7_win64.dll"));
+         if (!File.Exists(path)) throw new FileNotFoundException("Select a Cyberpunk 2077 installation containing bin/x64/oo2ext_7_win64.dll.", path);
+         lock (Gate)

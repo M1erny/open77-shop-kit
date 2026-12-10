@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "currency": "eddies",
+  "notes": "The shop's products. id: letters, digits and _ (it is the item id in open77_transactions too). price: whole eddies. age18: the till asks for 18+ before it sells it. weightG: what the item weighs in the player's pockets. Names are per language; 'en' is required.",
+  "categories": [
+    { "id": "drinks", "name": { "en": "Drinks" } },
+    { "id": "snacks", "name": { "en": "Snacks" } },
+    { "id": "food", "name": { "en": "Food to go" } },
+    { "id": "home", "name": { "en": "Everyday things" } },
+    { "id": "adult", "name": { "en": "18+" } }
+  ],
+  "products": [
+    { "id": "water_still", "category": "drinks", "price": 3, "weightG": 520, "name": { "en": "Still Water 0.5 l" } },
+    { "id": "cola_soda", "category": "drinks", "price": 4, "weightG": 350, "name": { "en": "Cola Soda, can" } },
+    { "id": "lemon_soda", "category": "drinks", "price": 4, "weightG": 350, "name": { "en": "Lemon Soda, can" } },
+    { "id": "energy_drink", "category": "drinks", "price": 6, "weightG": 270, "name": { "en": "Energy Drink, can" } },
+    { "id": "iced_coffee", "category": "drinks", "price": 7, "weightG": 260, "name": { "en": "Iced Coffee" } },
+    { "id": "orange_juice", "category": "drinks", "price": 8, "weightG": 1050, "name": { "en": "Orange Juice 1 l" } },
+    { "id": "salted_crisps", "category": "snacks", "price": 5, "weightG": 150, "name": { "en": "Salted Crisps" } },
+    { "id": "pretzel_sticks", "category": "snacks", "price": 4, "weightG": 200, "name": { "en": "Pretzel Sticks" } },
+    { "id": "milk_chocolate", "category": "snacks", "price": 3, "weightG": 100, "name": { "en": "Milk Chocolate Bar" } },
+    { "id": "instant_noodles", "category": "food", "price": 5, "weightG": 80, "name": { "en": "Instant Noodles Cup" } },
+    { "id": "ham_sandwich", "category": "food", "price": 9, "weightG": 220, "name": { "en": "Ham Sandwich" } },
+    { "id": "rice_ball", "category": "food", "price": 6, "weightG": 120, "name": { "en": "Rice Ball" } },
+    { "id": "aa_batteries", "category": "home", "price": 12, "weightG": 100, "name": { "en": "AA Batteries, 4 pack" } },
+    { "id": "pocket_tissues", "category": "home", "price": 2, "weightG": 40, "name": { "en": "Pocket Tissues" } },
+    { "id": "synth_beer", "category": "adult", "price": 6, "weightG": 520, "age18": true, "name": { "en": "Synth Beer, can" } },
+    { "id": "red_wine", "category": "adult", "price": 20, "weightG": 1300, "age18": true, "name": { "en": "Red Wine 0.75 l" } }
+  ]
+}
